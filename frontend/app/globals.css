@@ -1,31 +1,42 @@
 @import "tailwindcss";
 
 :root {
-  --background: #080b14;
-  --surface: #0e1220;
-  --surface-2: #141929;
+  --background: #fff8fd;
+  --surface: #ffffff;
+  --surface-2: #fff0f9;
 
-  --primary: #8b5cf6;
-  --primary-light: #a78bfa;
+  --primary: #ff4fa3;
+  --primary-light: #ff7fbe;
 
-  --pink: #ec4899;
-  --teal: #14b8a6;
-  --gold: #d4a853;
+  --pink: #ff6fb8;
+  --teal: #31c8c3;
+  --gold: #ffc857;
+  --sky: #7cc8ff;
+  --lavender: #c8b6ff;
 
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --text-muted: #475569;
+  --text-primary: #2f1938;
+  --text-secondary: #5c3b66;
+  --text-muted: #8b6a95;
 
-  --border: rgba(139, 92, 246, 0.15);
+  --border: rgba(255, 79, 163, 0.22);
 
-  --radius-sm: 8px;
-  --radius-md: 14px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
   --radius-lg: 24px;
 
   --shadow-glow:
-    0 0 20px rgba(139, 92, 246, 0.35);
+    0 12px 30px rgba(255, 79, 163, 0.18);
 
-  --font-body: "Inter", sans-serif;
+  --font-body:
+    "Avenir Next",
+    "Nunito",
+    "Segoe UI",
+    sans-serif;
+  --font-display:
+    "Comic Sans MS",
+    "Trebuchet MS",
+    "Segoe UI",
+    sans-serif;
 }
 
 /* Global Reset */
@@ -37,29 +48,33 @@
   box-sizing: border-box;
 }
 
-/* Smooth GPU Rendering */
-section,
-div,
-img,
-button {
-  transform: translateZ(0);
-
-  backface-visibility: hidden;
-
-  will-change: transform;
-}
-
 /* Base */
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  background: #0f0f10;
+  background:
+    radial-gradient(
+      1000px 600px at -10% -10%,
+      rgba(200, 182, 255, 0.28),
+      transparent 45%
+    ),
+    radial-gradient(
+      900px 500px at 110% 0%,
+      rgba(255, 127, 190, 0.26),
+      transparent 48%
+    ),
+    linear-gradient(
+      180deg,
+      #fffafd 0%,
+      #fff6fb 52%,
+      #fff2f9 100%
+    );
 
-  color: white;
+  color: var(--text-primary);
 
-  font-family: Inter, sans-serif;
+  font-family: var(--font-body);
 
   overflow-x: hidden;
 
@@ -72,9 +87,27 @@ body {
 
 /* Selection */
 ::selection {
-  background: #a855f7;
+  background: #ff75bb;
 
   color: white;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  color: var(--text-primary);
+}
+
+p,
+span,
+li,
+label,
+input,
+textarea,
+button {
+  letter-spacing: 0;
 }
 
 /* Scrollbar Hide */
@@ -86,4 +119,9 @@ body {
   -ms-overflow-style: none;
 
   scrollbar-width: none;
+}
+
+/* Prevent decorative absolute glow layers from blocking taps on mobile */
+div[class*="absolute"][class*="blur-"] {
+  pointer-events: none;
 }

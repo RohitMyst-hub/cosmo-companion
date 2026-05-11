@@ -246,11 +246,11 @@ export default function DashboardPage() {
 
   if (loading) {
     return (
-      <main className="min-h-screen bg-[#0F0F10] text-white flex items-center justify-center px-6">
+      <main className="min-h-screen bg-transparent text-[#2f1938] flex items-center justify-center px-6">
         <div className="text-center">
           <div className="mx-auto h-14 w-14 rounded-full border-2 border-pink-400 border-t-transparent animate-spin" />
 
-          <p className="mt-6 text-slate-300">
+          <p className="mt-6 text-[#5c3b66]">
             Preparing your dashboard...
           </p>
         </div>
@@ -259,15 +259,15 @@ export default function DashboardPage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#0F0F10] text-white overflow-hidden">
+    <main className="min-h-screen bg-transparent text-[#2f1938] overflow-hidden">
       <div className="absolute left-[-180px] top-[-180px] h-[520px] w-[520px] rounded-full bg-purple-500/20 blur-[130px]" />
       <div className="absolute right-[-180px] top-[260px] h-[420px] w-[420px] rounded-full bg-pink-500/15 blur-[120px]" />
 
-      <section className="relative z-10 px-6 py-8 md:px-10">
+      <section className="relative z-10 px-6 pt-32 pb-8 md:px-10">
         <div className="mx-auto max-w-7xl">
-          <header className="flex flex-col gap-5 border-b border-white/10 pb-8 md:flex-row md:items-center md:justify-between">
+          <header className="flex flex-col gap-5 border-b border-pink-200/70 pb-8 md:flex-row md:items-center md:justify-between">
             <div>
-              <p className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300">
+              <p className="inline-flex items-center gap-2 rounded-full border border-pink-200/70 bg-white/70 px-4 py-2 text-sm text-[#5c3b66]">
                 <Icon
                   name="sparkles"
                   className="h-4 w-4 text-pink-300"
@@ -281,14 +281,14 @@ export default function DashboardPage() {
                 Welcome, {profile?.full_name}
               </h1>
 
-              <p className="mt-3 max-w-2xl text-slate-400">
+              <p className="mt-3 max-w-2xl text-[#8b6a95]">
                 Your daily guidance, saved insights, and next best actions are ready.
               </p>
             </div>
 
             <button
               onClick={handleLogout}
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 text-sm font-semibold text-white transition hover:bg-white/10"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-pink-200/70 bg-white/70 px-5 text-sm font-semibold text-white transition hover:bg-white/10"
             >
               <Icon
                 name="logout"
@@ -299,7 +299,7 @@ export default function DashboardPage() {
           </header>
 
           <div className="mt-8 grid gap-6 lg:grid-cols-[1.35fr_0.65fr]">
-            <section className="rounded-[32px] border border-white/10 bg-gradient-to-br from-purple-500/15 via-pink-500/10 to-orange-400/10 p-6 md:p-8">
+            <section className="rounded-[32px] border border-pink-200/70 bg-gradient-to-br from-purple-500/15 via-pink-500/10 to-orange-400/10 p-6 md:p-8">
               <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
                 <div>
                   <p className="text-sm uppercase tracking-[0.24em] text-pink-200">
@@ -310,14 +310,14 @@ export default function DashboardPage() {
                     {dailyInsight.mood}
                   </h2>
 
-                  <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-300">
+                  <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#5c3b66]">
                     {dailyInsight.text} Your best move is to choose one clear intention and act before overthinking takes over.
                   </p>
                 </div>
 
                 <div className="grid min-w-[220px] grid-cols-2 gap-3">
-                  <div className="rounded-3xl border border-white/10 bg-black/20 p-5">
-                    <p className="text-sm text-slate-400">
+                  <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5">
+                    <p className="text-sm text-[#8b6a95]">
                       Lucky No.
                     </p>
                     <p className="mt-2 text-4xl font-black">
@@ -325,8 +325,8 @@ export default function DashboardPage() {
                     </p>
                   </div>
 
-                  <div className="rounded-3xl border border-white/10 bg-black/20 p-5">
-                    <p className="text-sm text-slate-400">
+                  <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5">
+                    <p className="text-sm text-[#8b6a95]">
                       Energy
                     </p>
                     <p className="mt-2 text-4xl font-black">
@@ -337,7 +337,7 @@ export default function DashboardPage() {
               </div>
             </section>
 
-            <aside className="rounded-[32px] border border-white/10 bg-white/[0.04] p-6">
+            <aside className="rounded-[32px] border border-pink-200/70 bg-white/75 p-6">
               <div className="flex items-center gap-4">
                 <div className="flex h-16 w-16 items-center justify-center rounded-3xl bg-gradient-to-br from-violet-500 to-pink-500">
                   <Icon
@@ -347,7 +347,7 @@ export default function DashboardPage() {
                 </div>
 
                 <div>
-                  <p className="text-sm text-slate-400">
+                  <p className="text-sm text-[#8b6a95]">
                     Profile status
                   </p>
                   <h2 className="text-2xl font-black">
@@ -387,7 +387,7 @@ export default function DashboardPage() {
                 <Link
                   key={action.title}
                   href={action.href}
-                  className="group rounded-[28px] border border-white/10 bg-white/[0.04] p-6 transition hover:-translate-y-1 hover:bg-white/[0.07]"
+                  className="group rounded-[28px] border border-pink-200/70 bg-white/75 p-6 transition hover:-translate-y-1 hover:bg-white/90"
                 >
                   <div
                     className={`flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br ${action.color}`}
@@ -402,7 +402,7 @@ export default function DashboardPage() {
                     {action.title}
                   </h3>
 
-                  <p className="mt-3 min-h-12 text-sm leading-relaxed text-slate-400">
+                  <p className="mt-3 min-h-12 text-sm leading-relaxed text-[#8b6a95]">
                     {action.text}
                   </p>
 
@@ -419,10 +419,10 @@ export default function DashboardPage() {
           </section>
 
           <div className="mt-6 grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
-            <section className="rounded-[32px] border border-white/10 bg-white/[0.04] p-6">
+            <section className="rounded-[32px] border border-pink-200/70 bg-white/75 p-6">
               <div className="flex items-center justify-between gap-4">
                 <div>
-                  <p className="text-sm uppercase tracking-[0.22em] text-slate-500">
+                  <p className="text-sm uppercase tracking-[0.22em] text-[#8b6a95]">
                     Recent
                   </p>
                   <h2 className="mt-2 text-3xl font-black">
@@ -451,7 +451,7 @@ export default function DashboardPage() {
                           <h3 className="font-bold">
                             {result.resultTitle}
                           </h3>
-                          <p className="mt-1 text-sm text-slate-400">
+                          <p className="mt-1 text-sm text-[#8b6a95]">
                             {result.yourSign} + {result.partnerSign}
                           </p>
                         </div>
@@ -475,12 +475,12 @@ export default function DashboardPage() {
                           <h3 className="font-bold">
                             Chat with {session.astrologer}
                           </h3>
-                          <p className="mt-1 text-sm text-slate-400">
+                          <p className="mt-1 text-sm text-[#8b6a95]">
                             {session.messages} messages · {session.price}
                           </p>
                         </div>
 
-                        <span className="rounded-full bg-white/10 px-3 py-1 text-xs text-slate-300">
+                        <span className="rounded-full bg-white/10 px-3 py-1 text-xs text-[#5c3b66]">
                           Saved
                         </span>
                       </div>
@@ -490,19 +490,19 @@ export default function DashboardPage() {
                 {recentActivity.map((item) => (
                   <div
                     key={item.title}
-                    className="rounded-3xl border border-white/10 bg-black/20 p-4"
+                    className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-4"
                   >
                     <div className="flex items-start justify-between gap-4">
                       <div>
                         <h3 className="font-bold">
                           {item.title}
                         </h3>
-                        <p className="mt-1 text-sm text-slate-400">
+                        <p className="mt-1 text-sm text-[#8b6a95]">
                           {item.detail}
                         </p>
                       </div>
 
-                      <span className="rounded-full bg-white/10 px-3 py-1 text-xs text-slate-300">
+                      <span className="rounded-full bg-white/10 px-3 py-1 text-xs text-[#5c3b66]">
                         {item.time}
                       </span>
                     </div>
@@ -511,10 +511,10 @@ export default function DashboardPage() {
               </div>
             </section>
 
-            <section className="rounded-[32px] border border-white/10 bg-white/[0.04] p-6">
+            <section className="rounded-[32px] border border-pink-200/70 bg-white/75 p-6">
               <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
                 <div>
-                  <p className="text-sm uppercase tracking-[0.22em] text-slate-500">
+                  <p className="text-sm uppercase tracking-[0.22em] text-[#8b6a95]">
                     Recommended
                   </p>
                   <h2 className="mt-2 text-3xl font-black">
@@ -538,14 +538,14 @@ export default function DashboardPage() {
                 {featuredAstrologers.slice(0, 2).map((astro) => (
                   <div
                     key={astro.id}
-                    className="rounded-3xl border border-white/10 bg-black/20 p-5"
+                    className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5"
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div>
                         <h3 className="text-xl font-black">
                           {astro.name}
                         </h3>
-                        <p className="mt-2 text-sm text-slate-400">
+                        <p className="mt-2 text-sm text-[#8b6a95]">
                           {astro.skill}
                         </p>
                       </div>
@@ -555,12 +555,12 @@ export default function DashboardPage() {
                       </span>
                     </div>
 
-                    <p className="mt-5 text-sm leading-relaxed text-slate-300">
+                    <p className="mt-5 text-sm leading-relaxed text-[#5c3b66]">
                       {astro.vibe}
                     </p>
 
                     <div className="mt-5 flex items-center justify-between text-sm">
-                      <span className="text-slate-400">
+                      <span className="text-[#8b6a95]">
                         Rating {astro.rating}
                       </span>
                       <span className="font-bold">
@@ -573,7 +573,7 @@ export default function DashboardPage() {
             </section>
           </div>
 
-          <section className="mt-6 rounded-[32px] border border-white/10 bg-gradient-to-br from-emerald-500/15 to-teal-500/10 p-6">
+          <section className="mt-6 rounded-[32px] border border-pink-200/70 bg-gradient-to-br from-emerald-500/15 to-teal-500/10 p-6">
             <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
               <div>
                 <p className="text-sm uppercase tracking-[0.22em] text-emerald-200">
@@ -582,7 +582,7 @@ export default function DashboardPage() {
                 <h2 className="mt-2 text-4xl font-black">
                   Rs {walletBalance}
                 </h2>
-                <p className="mt-2 text-sm text-slate-300">
+                <p className="mt-2 text-sm text-[#5c3b66]">
                   Used for simulated astrologer session charges.
                 </p>
               </div>
@@ -596,10 +596,10 @@ export default function DashboardPage() {
             </div>
           </section>
 
-          <section className="mt-6 rounded-[32px] border border-white/10 bg-white/[0.04] p-6">
+          <section className="mt-6 rounded-[32px] border border-pink-200/70 bg-white/75 p-6">
             <div className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
               <div>
-                <p className="text-sm uppercase tracking-[0.22em] text-slate-500">
+                <p className="text-sm uppercase tracking-[0.22em] text-[#8b6a95]">
                   Saved insights
                 </p>
                 <h2 className="mt-2 text-3xl font-black">
@@ -612,7 +612,7 @@ export default function DashboardPage() {
               {savedNotes.map((note) => (
                 <div
                   key={note}
-                  className="rounded-3xl border border-white/10 bg-black/20 p-5 text-sm leading-relaxed text-slate-300"
+                  className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5 text-sm leading-relaxed text-[#5c3b66]"
                 >
                   {note}
                 </div>
@@ -635,7 +635,7 @@ function ProfileRow({
   value?: string;
 }) {
   return (
-    <div className="flex items-center gap-3 rounded-3xl border border-white/10 bg-black/20 p-4">
+    <div className="flex items-center gap-3 rounded-3xl border border-pink-200/70 bg-pink-50/70 p-4">
       <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-white/10">
         <Icon
           name={icon}
@@ -644,7 +644,7 @@ function ProfileRow({
       </div>
 
       <div className="min-w-0">
-        <p className="text-xs text-slate-500">
+        <p className="text-xs text-[#8b6a95]">
           {label}
         </p>
         <p className="truncate font-semibold capitalize text-slate-100">

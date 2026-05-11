@@ -25,7 +25,7 @@ export default function WhyCosmo() {
         left-[-100px]
         w-[400px]
         h-[400px]
-        bg-purple-500/10
+        bg-[#c8b6ff]/30
         blur-[120px]
         rounded-full
         "
@@ -79,7 +79,7 @@ export default function WhyCosmo() {
           <p
             className="
             mt-6
-            text-slate-400
+            text-[#6d4b79]
             text-base
             md:text-lg
             max-w-2xl
@@ -108,11 +108,7 @@ export default function WhyCosmo() {
 
             <motion.div
               key={index}
-
-              initial={{
-                opacity: 0,
-                y: 30,
-              }}
+              initial={false}
 
               whileInView={{
                 opacity: 1,
@@ -132,7 +128,7 @@ export default function WhyCosmo() {
               rounded-[28px]
               sm:rounded-[36px]
               border
-              border-white/10
+              border-pink-200/70
               bg-gradient-to-br
               ${item.color}
               p-6
@@ -148,7 +144,7 @@ export default function WhyCosmo() {
                 right-[-80px]
                 w-[180px]
                 h-[180px]
-                bg-white/10
+                bg-pink-100/60
                 blur-[80px]
                 rounded-full
                 "
@@ -162,7 +158,7 @@ export default function WhyCosmo() {
                   w-16
                   h-16
                   rounded-3xl
-                  bg-white/10
+                  bg-white/75
                   backdrop-blur-xl
                   flex
                   items-center
@@ -190,7 +186,7 @@ export default function WhyCosmo() {
                 <p
                   className="
                   mt-4
-                  text-slate-200
+                  text-[#4a2d57]
                   text-base
                   sm:text-lg
                   leading-relaxed
@@ -208,7 +204,7 @@ export default function WhyCosmo() {
                   px-4
                   py-2
                   rounded-full
-                  bg-white/10
+                  bg-white/80
                   backdrop-blur-xl
                   text-sm
                   font-semibold

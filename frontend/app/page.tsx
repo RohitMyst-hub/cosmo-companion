@@ -1,7 +1,5 @@
 "use client";
 
-import dynamic from "next/dynamic";
-
 import CosmicFeed from "@/components/CosmicFeed";
 import Astrologers from "@/components/Astrologers";
 import HoroscopeStories from "@/components/HoroscopeStories";
@@ -10,21 +8,7 @@ import WhyCosmo from "@/components/WhyCosmo";
 import Testimonials from "@/components/Testimonials";
 import MobileApp from "@/components/MobileApp";
 import Footer from "@/components/Footer";
-
-/* Dynamic Components */
-const Navbar = dynamic(
-  () => import("@/components/Navbar"),
-  {
-    ssr: false,
-  }
-);
-
-const Hero = dynamic(
-  () => import("@/components/Hero"),
-  {
-    ssr: false,
-  }
-);
+import Hero from "@/components/Hero";
 
 export default function HomePage() {
 
@@ -33,8 +17,7 @@ export default function HomePage() {
     <main
       className="
       relative
-      bg-[#0F0F10]
-      text-white
+      text-[#2f1938]
       overflow-x-hidden
       "
     >
@@ -48,7 +31,7 @@ export default function HomePage() {
         -translate-x-1/2
         w-[900px]
         h-[500px]
-        bg-purple-500/10
+        bg-pink-300/30
         blur-[120px]
         rounded-full
         pointer-events-none
@@ -63,7 +46,7 @@ export default function HomePage() {
         right-[-200px]
         w-[500px]
         h-[500px]
-        bg-pink-500/10
+        bg-[#c8b6ff]/35
         blur-[120px]
         rounded-full
         pointer-events-none
@@ -78,17 +61,12 @@ export default function HomePage() {
         left-[-200px]
         w-[500px]
         h-[500px]
-        bg-orange-400/10
+        bg-[#7cc8ff]/25
         blur-[120px]
         rounded-full
         pointer-events-none
         "
       />
-
-      {/* Navbar */}
-      <section className="relative z-50">
-        <Navbar />
-      </section>
 
       {/* Hero */}
       <section className="relative z-10">

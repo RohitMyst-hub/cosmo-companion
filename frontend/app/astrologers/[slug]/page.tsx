@@ -52,15 +52,15 @@ export default async function AstrologerDetailPage({
   )}`;
 
   return (
-    <main className="min-h-screen bg-[#0F0F10] text-white overflow-hidden">
+    <main className="min-h-screen bg-transparent text-[#2f1938] overflow-hidden">
       <div className="absolute left-[-180px] top-[-180px] h-[520px] w-[520px] rounded-full bg-purple-500/20 blur-[130px]" />
       <div className="absolute right-[-160px] bottom-[-160px] h-[460px] w-[460px] rounded-full bg-pink-500/15 blur-[120px]" />
 
-      <section className="relative z-10 mx-auto max-w-7xl px-6 py-8 md:px-10">
+      <section className="relative z-10 mx-auto max-w-7xl px-6 pt-32 pb-8 md:px-10">
         <div className="mb-8 flex items-center justify-between gap-4">
           <Link
             href="/astrologers"
-            className="rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-slate-300 transition hover:bg-white/10"
+            className="rounded-full border border-pink-200/70 bg-white/70 px-5 py-3 text-sm font-semibold text-[#5c3b66] transition hover:bg-white/10"
           >
             Back to Astrologers
           </Link>
@@ -75,7 +75,7 @@ export default async function AstrologerDetailPage({
 
         <section className="grid gap-6 lg:grid-cols-[0.75fr_1.25fr]">
           <aside
-            className={`rounded-[40px] border border-white/10 bg-gradient-to-br ${astrologer.color} p-5`}
+            className={`rounded-[40px] border border-pink-200/70 bg-gradient-to-br ${astrologer.color} p-5`}
           >
             <Image
               src={astrologer.image}
@@ -106,8 +106,8 @@ export default async function AstrologerDetailPage({
             </div>
           </aside>
 
-          <section className="rounded-[40px] border border-white/10 bg-white/[0.04] p-6 md:p-8">
-            <p className="inline-flex rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-pink-200">
+          <section className="rounded-[40px] border border-pink-200/70 bg-white/75 p-6 md:p-8">
+            <p className="inline-flex rounded-full border border-pink-200/70 bg-white/70 px-4 py-2 text-sm text-pink-200">
               {category} Specialist
             </p>
 
@@ -115,11 +115,11 @@ export default async function AstrologerDetailPage({
               {astrologer.name}
             </h1>
 
-            <p className="mt-4 text-xl text-slate-300">
+            <p className="mt-4 text-xl text-[#5c3b66]">
               {astrologer.skill}
             </p>
 
-            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-slate-400">
+            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-[#8b6a95]">
               {astrologer.vibe}. Start with one clear question and this session will help you turn emotional noise into a calmer next step.
             </p>
 
@@ -138,10 +138,10 @@ export default async function AstrologerDetailPage({
               />
             </div>
 
-            <div className="mt-8 rounded-[32px] border border-white/10 bg-black/20 p-6">
+            <div className="mt-8 rounded-[32px] border border-pink-200/70 bg-pink-50/70 p-6">
               <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
                 <div>
-                  <p className="text-sm uppercase tracking-[0.22em] text-slate-500">
+                  <p className="text-sm uppercase tracking-[0.22em] text-[#8b6a95]">
                     Session preview
                   </p>
                   <h2 className="mt-3 text-3xl font-black">
@@ -164,7 +164,7 @@ export default async function AstrologerDetailPage({
                     href={`${chatPath}&prompt=${encodeURIComponent(
                       `I want guidance about ${topic.toLowerCase()}`
                     )}`}
-                    className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300 transition hover:bg-white/10"
+                    className="rounded-full border border-pink-200/70 bg-white/70 px-4 py-2 text-sm text-[#5c3b66] transition hover:bg-white/10"
                   >
                     {topic}
                   </Link>
@@ -181,15 +181,15 @@ export default async function AstrologerDetailPage({
                 {reviewSnippets.map((review, index) => (
                   <div
                     key={review}
-                    className="rounded-3xl border border-white/10 bg-black/20 p-5"
+                    className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5"
                   >
                     <p className="text-sm text-yellow-200">
                       5.0 rating
                     </p>
-                    <p className="mt-3 text-sm leading-relaxed text-slate-300">
+                    <p className="mt-3 text-sm leading-relaxed text-[#5c3b66]">
                       {review}
                     </p>
-                    <p className="mt-4 text-xs text-slate-500">
+                    <p className="mt-4 text-xs text-[#8b6a95]">
                       Verified user {index + 1}
                     </p>
                   </div>
@@ -211,8 +211,8 @@ function Metric({
   value: string;
 }) {
   return (
-    <div className="rounded-3xl border border-white/10 bg-black/25 p-4">
-      <p className="text-xs text-slate-400">
+    <div className="rounded-3xl border border-pink-200/70 bg-pink-50/75 p-4">
+      <p className="text-xs text-[#8b6a95]">
         {label}
       </p>
       <h3 className="mt-2 text-xl font-black">
@@ -230,8 +230,8 @@ function InfoCard({
   text: string;
 }) {
   return (
-    <div className="rounded-3xl border border-white/10 bg-black/20 p-5">
-      <p className="text-sm text-slate-500">
+    <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5">
+      <p className="text-sm text-[#8b6a95]">
         {title}
       </p>
       <h3 className="mt-2 text-2xl font-black">

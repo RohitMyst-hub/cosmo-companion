@@ -115,17 +115,17 @@ export default function AuthPage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#0F0F10] text-white overflow-hidden relative flex items-center justify-center px-6 py-20">
+    <main className="min-h-screen bg-transparent text-[#2f1938] overflow-hidden relative flex items-center justify-center px-6 pb-20 pt-36">
       <div className="absolute top-[-200px] left-[-100px] w-[500px] h-[500px] bg-purple-500/20 blur-[120px] rounded-full" />
       <div className="absolute bottom-[-200px] right-[-100px] w-[500px] h-[500px] bg-pink-500/20 blur-[120px] rounded-full" />
 
       <div className="relative z-10 max-w-6xl w-full grid md:grid-cols-2 gap-14 items-center">
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
         >
-          <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-white/10 bg-white/5 text-sm text-slate-300 mb-8">
+          <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-pink-200/70 bg-white/70 text-sm text-[#5c3b66] mb-8">
             Astrology for the next generation
           </div>
 
@@ -137,7 +137,7 @@ export default function AuthPage() {
             </span>
           </h1>
 
-          <p className="mt-8 text-lg text-slate-400 leading-relaxed max-w-xl">
+          <p className="mt-8 text-lg text-[#8b6a95] leading-relaxed max-w-xl">
             Join COSMO to access personalized horoscopes, compatibility insights, AI-powered astrology, and premium spiritual guidance.
           </p>
 
@@ -146,7 +146,7 @@ export default function AuthPage() {
               <h3 className="text-4xl font-black">
                 5M+
               </h3>
-              <p className="text-slate-400 mt-1">
+              <p className="text-[#8b6a95] mt-1">
                 Active Users
               </p>
             </div>
@@ -155,7 +155,7 @@ export default function AuthPage() {
               <h3 className="text-4xl font-black">
                 4.9
               </h3>
-              <p className="text-slate-400 mt-1">
+              <p className="text-[#8b6a95] mt-1">
                 App Rating
               </p>
             </div>
@@ -164,7 +164,7 @@ export default function AuthPage() {
               <h3 className="text-4xl font-black">
                 24/7
               </h3>
-              <p className="text-slate-400 mt-1">
+              <p className="text-[#8b6a95] mt-1">
                 Live Astrologers
               </p>
             </div>
@@ -172,12 +172,12 @@ export default function AuthPage() {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <div className="rounded-[40px] border border-white/10 bg-white/[0.04] backdrop-blur-2xl p-8 md:p-10 shadow-[0_20px_80px_rgba(0,0,0,0.4)]">
-            <div className="grid grid-cols-2 gap-2 rounded-2xl bg-black/30 p-1">
+          <div className="rounded-[40px] border border-pink-200/70 bg-white/75 backdrop-blur-2xl p-8 md:p-10 shadow-[0_20px_80px_rgba(255,79,163,0.18)]">
+            <div className="grid grid-cols-2 gap-2 rounded-2xl bg-pink-50/80 p-1">
               {(["login", "signup"] as AuthMode[]).map(
                 (item) => (
                   <button
@@ -191,7 +191,7 @@ export default function AuthPage() {
                     className={`rounded-xl py-3 font-semibold capitalize transition ${
                       mode === item
                         ? "bg-white text-black"
-                        : "text-slate-400 hover:text-white"
+                        : "text-[#8b6a95] hover:text-white"
                     }`}
                   >
                     {item}
@@ -206,7 +206,7 @@ export default function AuthPage() {
                 : "Create Account"}
             </h2>
 
-            <p className="text-slate-400 mb-8">
+            <p className="text-[#8b6a95] mb-8">
               {mode === "login"
                 ? "Login to continue your cosmic journey."
                 : "Sign up and build your personal cosmic profile."}
@@ -224,7 +224,7 @@ export default function AuthPage() {
                   setEmail(event.target.value)
                 }
                 required
-                className="w-full rounded-2xl bg-white/[0.05] border border-white/10 px-5 py-4 outline-none text-white placeholder:text-slate-500 focus:border-purple-500 transition-all"
+                className="w-full rounded-2xl bg-white/80 border border-pink-200/70 px-5 py-4 outline-none text-white placeholder:text-[#8b6a95] focus:border-purple-500 transition-all"
               />
 
               <input
@@ -236,7 +236,7 @@ export default function AuthPage() {
                 }
                 required
                 minLength={6}
-                className="w-full rounded-2xl bg-white/[0.05] border border-white/10 px-5 py-4 outline-none text-white placeholder:text-slate-500 focus:border-purple-500 transition-all"
+                className="w-full rounded-2xl bg-white/80 border border-pink-200/70 px-5 py-4 outline-none text-white placeholder:text-[#8b6a95] focus:border-purple-500 transition-all"
               />
 
               {error && (
@@ -266,7 +266,7 @@ export default function AuthPage() {
 
             <div className="flex items-center gap-4 my-8">
               <div className="h-px bg-white/10 flex-1" />
-              <span className="text-slate-500 text-sm">
+              <span className="text-[#8b6a95] text-sm">
                 OR
               </span>
               <div className="h-px bg-white/10 flex-1" />

@@ -82,20 +82,20 @@ export default function HoroscopePage() {
     useState(horoscopeData[4]);
 
   return (
-    <div className="min-h-screen bg-[#050507] text-white overflow-hidden">
+    <div className="min-h-screen bg-transparent text-[#2f1938] overflow-hidden">
 
       {/* BACKGROUND */}
       <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-fuchsia-500/20 blur-[120px]" />
       <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-violet-500/20 blur-[120px]" />
 
-      <div className="relative z-10 px-5 md:px-10 lg:px-16 py-10">
+      <div className="relative z-10 px-5 pb-10 pt-36 md:px-10 lg:px-16">
 
         {/* HERO */}
         <div className="max-w-6xl mx-auto text-center">
 
-          <div className="inline-flex items-center gap-3 px-5 py-2 rounded-full border border-white/10 bg-white/5 backdrop-blur-xl">
+          <div className="inline-flex items-center gap-3 px-5 py-2 rounded-full border border-pink-200/70 bg-white/70 backdrop-blur-xl">
             <div className="w-2 h-2 rounded-full bg-pink-400 animate-pulse" />
-            <span className="text-sm text-neutral-300">
+            <span className="text-sm text-[#5c3b66]">
               Cosmic energy updated daily ✨
             </span>
           </div>
@@ -112,7 +112,7 @@ export default function HoroscopePage() {
             But Make It Gen-Z
           </h1>
 
-          <p className="text-neutral-400 text-lg md:text-xl mt-8 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-[#8b6a95] text-lg md:text-xl mt-8 max-w-2xl mx-auto leading-relaxed">
             Daily cosmic updates, chaotic energy checks,
             relationship vibes and destiny drops —
             all designed for today’s generation.
@@ -128,8 +128,8 @@ export default function HoroscopePage() {
             mt-16
             rounded-[40px]
             border
-            border-white/10
-            bg-white/[0.04]
+            border-pink-200/70
+            bg-white/75
             backdrop-blur-2xl
             p-8
             md:p-10
@@ -154,7 +154,7 @@ export default function HoroscopePage() {
                 testing everyone rn 💀
               </h2>
 
-              <p className="text-neutral-400 mt-5 max-w-xl leading-relaxed">
+              <p className="text-[#8b6a95] mt-5 max-w-xl leading-relaxed">
                 Expect mixed signals, random nostalgia,
                 emotional overthinking and accidental texting today.
               </p>
@@ -199,8 +199,8 @@ export default function HoroscopePage() {
                 rounded-[34px]
                 overflow-hidden
                 border
-                border-white/10
-                bg-white/[0.04]
+                border-pink-200/70
+                bg-white/75
                 backdrop-blur-2xl
                 hover:border-fuchsia-500/40
                 transition-all
@@ -269,7 +269,7 @@ export default function HoroscopePage() {
                 <div className="flex items-center justify-between">
 
                   <div>
-                    <p className="text-neutral-500 text-sm">
+                    <p className="text-[#8b6a95] text-sm">
                       Todays Mood
                     </p>
 
@@ -283,9 +283,9 @@ export default function HoroscopePage() {
                       w-14
                       h-14
                       rounded-2xl
-                      bg-white/5
+                      bg-white/70
                       border
-                      border-white/10
+                      border-pink-200/70
                       flex
                       items-center
                       justify-center
@@ -297,7 +297,7 @@ export default function HoroscopePage() {
 
                 </div>
 
-                <p className="text-neutral-400 mt-6 leading-relaxed">
+                <p className="text-[#8b6a95] mt-6 leading-relaxed">
                   The universe wants you to stop doubting yourself.
                   Big energy shifts are happening around your relationships,
                   career and emotional decisions today.
@@ -311,9 +311,9 @@ export default function HoroscopePage() {
                     className="
                       h-14
                       rounded-2xl
-                      bg-white/5
+                      bg-white/70
                       border
-                      border-white/10
+                      border-pink-200/70
                       hover:bg-white/10
                       transition-all
                       font-semibold
@@ -350,7 +350,7 @@ export default function HoroscopePage() {
 
         </div>
 
-        <section className="max-w-6xl mx-auto mt-16 rounded-[40px] border border-white/10 bg-white/[0.04] p-8 md:p-10">
+        <section className="max-w-6xl mx-auto mt-16 rounded-[40px] border border-pink-200/70 bg-white/75 p-8 md:p-10">
           <p className="text-fuchsia-400 font-semibold">
             SELECTED READING
           </p>
@@ -375,7 +375,7 @@ export default function HoroscopePage() {
                 Today&apos;s full guidance
               </h2>
 
-              <p className="mt-5 leading-relaxed text-neutral-300">
+              <p className="mt-5 leading-relaxed text-[#5c3b66]">
                 {selectedSign.name}, today is asking you to stop reacting to every signal and choose one clear priority. Your relationship energy is sensitive, your career energy needs confidence, and your emotional energy improves when you stop checking for proof every five minutes.
               </p>
 
@@ -410,8 +410,8 @@ function InsightCard({
   value: string;
 }) {
   return (
-    <div className="rounded-3xl border border-white/10 bg-black/20 p-5">
-      <p className="text-sm text-neutral-500">
+    <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5">
+      <p className="text-sm text-[#8b6a95]">
         {label}
       </p>
       <h3 className="mt-2 text-2xl font-black">

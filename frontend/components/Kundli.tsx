@@ -167,10 +167,7 @@ export default function Kundli() {
           ">
 
             <motion.div
-              initial={{
-                opacity: 0,
-                y: 40,
-              }}
+              initial={false}
 
               whileInView={{
                 opacity: 1,

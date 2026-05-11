@@ -11,7 +11,6 @@ import {
 
 import { motion } from "framer-motion";
 
-import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 import { astrologers } from "@/data/astrologers";
@@ -105,7 +104,7 @@ export default function AstrologersPage() {
       className="
       relative
       min-h-screen
-      bg-[#0F0F10]
+      bg-transparent
       text-white
       overflow-x-hidden
       "
@@ -125,9 +124,6 @@ export default function AstrologersPage() {
         rounded-full
         "
       />
-
-      {/* Navbar */}
-      <Navbar />
 
       {/* Hero */}
       <section
@@ -186,7 +182,7 @@ export default function AstrologersPage() {
             mt-8
             max-w-2xl
             text-lg
-            text-slate-400
+            text-[#8b6a95]
             leading-relaxed
             "
           >
@@ -248,9 +244,9 @@ export default function AstrologersPage() {
                     text-white
                   `
                   : `
-                    border-white/10
-                    bg-white/5
-                    text-slate-300
+                    border-pink-200/70
+                    bg-white/70
+                    text-[#5c3b66]
                   `
               }
               `}
@@ -340,7 +336,7 @@ export default function AstrologersPage() {
                 overflow-hidden
                 rounded-[36px]
                 border
-                border-white/10
+                border-pink-200/70
                 bg-gradient-to-br
                 ${astro.color}
                 p-5
@@ -438,7 +434,7 @@ export default function AstrologersPage() {
                       <p
                         className="
                         mt-2
-                        text-slate-300
+                        text-[#5c3b66]
                         text-sm
                         "
                       >
@@ -496,7 +492,7 @@ export default function AstrologersPage() {
 
                       <p
                         className="
-                        text-slate-400
+                        text-[#8b6a95]
                         text-xs
                         "
                       >
@@ -519,7 +515,7 @@ export default function AstrologersPage() {
 
                       <p
                         className="
-                        text-slate-400
+                        text-[#8b6a95]
                         text-xs
                         "
                       >
@@ -627,11 +623,7 @@ export default function AstrologersPage() {
 
               <motion.div
                 key={astro.name}
-
-                initial={{
-                  opacity: 0,
-                  y: 40,
-                }}
+                initial={false}
 
                 whileInView={{
                   opacity: 1,
@@ -652,7 +644,7 @@ export default function AstrologersPage() {
                 overflow-hidden
                 rounded-[36px]
                 border
-                border-white/10
+                border-pink-200/70
                 bg-gradient-to-br
                 ${astro.color}
                 p-5
@@ -747,7 +739,7 @@ export default function AstrologersPage() {
                       <p
                         className="
                         mt-2
-                        text-slate-300
+                        text-[#5c3b66]
                         text-sm
                         "
                       >
@@ -805,7 +797,7 @@ export default function AstrologersPage() {
 
                       <p
                         className="
-                        text-slate-400
+                        text-[#8b6a95]
                         text-xs
                         "
                       >
@@ -828,7 +820,7 @@ export default function AstrologersPage() {
 
                       <p
                         className="
-                        text-slate-400
+                        text-[#8b6a95]
                         text-xs
                         "
                       >

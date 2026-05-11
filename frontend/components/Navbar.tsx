@@ -1,8 +1,10 @@
 "use client";
 
+/* eslint-disable @next/next/no-html-link-for-pages */
+
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { useState, useSyncExternalStore } from "react";
+import { useSyncExternalStore } from "react";
 
 import { useAuth } from "@/providers/auth-provider";
 
@@ -26,7 +28,6 @@ function getServerDemoModeSnapshot() {
 
 export default function Navbar() {
   const { user, loading } = useAuth();
-  const [menuOpen, setMenuOpen] = useState(false);
   const isDemo = useSyncExternalStore(
     subscribeToDemoMode,
     getDemoModeSnapshot,
@@ -38,7 +39,7 @@ export default function Navbar() {
   return (
 
     <motion.header
-      initial={{ y: -80 }}
+      initial={false}
       animate={{ y: 0 }}
       transition={{ duration: 0.6 }}
 
@@ -65,8 +66,8 @@ export default function Navbar() {
         justify-between
         rounded-full
         border
-        border-white/10
-        bg-black/30
+        border-pink-200/70
+        bg-white/75
         backdrop-blur-2xl
         px-4
         sm:px-6
@@ -110,7 +111,7 @@ export default function Navbar() {
               COSMO
             </h1>
 
-            <p className="hidden sm:block text-xs text-slate-400 -mt-1">
+            <p className="hidden sm:block text-xs text-[#8b6a95] -mt-1">
               astrology for gen-z
             </p>
 
@@ -133,8 +134,8 @@ export default function Navbar() {
           <Link
             href="/astrologers"
             className="
-            text-slate-300
-            hover:text-white
+            text-[#5c3b66]
+            hover:text-[#2f1938]
             transition-all
             duration-300
             "
@@ -145,8 +146,8 @@ export default function Navbar() {
           <Link
             href="/horoscope"
             className="
-            text-slate-300
-            hover:text-white
+            text-[#5c3b66]
+            hover:text-[#2f1938]
             transition-all
             duration-300
             "
@@ -157,8 +158,8 @@ export default function Navbar() {
           <Link
             href="/compatibility"
             className="
-            text-slate-300
-            hover:text-white
+            text-[#5c3b66]
+            hover:text-[#2f1938]
             transition-all
             duration-300
             "
@@ -169,8 +170,8 @@ export default function Navbar() {
           <Link
             href="/chat"
             className="
-            text-slate-300
-            hover:text-white
+            text-[#5c3b66]
+            hover:text-[#2f1938]
             transition-all
             duration-300
             "
@@ -181,8 +182,8 @@ export default function Navbar() {
           <Link
             href="/kundli"
             className="
-            text-slate-300
-            hover:text-white
+            text-[#5c3b66]
+            hover:text-[#2f1938]
             transition-all
             duration-300
             "
@@ -193,8 +194,8 @@ export default function Navbar() {
           <Link
             href="/about"
             className="
-            text-slate-300
-            hover:text-white
+            text-[#5c3b66]
+            hover:text-[#2f1938]
             transition-all
             duration-300
             "
@@ -215,8 +216,8 @@ export default function Navbar() {
               sm:w-28
               rounded-full
               border
-              border-white/10
-              bg-white/5
+              border-pink-200/70
+              bg-pink-100/60
               "
             />
           ) : isLoggedIn ? (
@@ -230,11 +231,11 @@ export default function Navbar() {
                 py-3
                 rounded-full
                 border
-                border-white/10
-                bg-white/5
-                text-white
+                border-pink-200/70
+                bg-white/90
+                text-[#5c3b66]
                 font-semibold
-                hover:bg-white/10
+                hover:bg-white
                 transition-all
                 duration-300
                 "
@@ -290,56 +291,64 @@ export default function Navbar() {
             </Link>
           )}
 
-          <button
-            type="button"
-            onClick={() => setMenuOpen((value) => !value)}
-            className="
-            inline-flex
-            md:hidden
-            h-10
-            w-10
-            items-center
-            justify-center
-            rounded-full
-            border
-            border-white/10
-            bg-white/5
-            text-white
-            "
-            aria-label="Toggle navigation"
-          >
-            {menuOpen ? "X" : "≡"}
-          </button>
+          <details className="group relative md:hidden">
+            <summary
+              className="
+              flex
+              h-10
+              w-10
+              cursor-pointer
+              list-none
+              items-center
+              justify-center
+              rounded-full
+              border
+              border-pink-200/70
+              bg-pink-100/60
+              text-[#5c3b66]
+              [&::-webkit-details-marker]:hidden
+              "
+              aria-label="Toggle navigation"
+            >
+              <span className="group-open:hidden">☰</span>
+              <span className="hidden group-open:inline">X</span>
+            </summary>
+
+            <div
+              className="
+              fixed
+              left-4
+              right-4
+              top-24
+              z-[60]
+              rounded-3xl
+              border
+              border-pink-200/70
+              bg-white/95
+              p-4
+              text-sm
+              font-semibold
+              text-[#5c3b66]
+              shadow-[0_20px_80px_rgba(255,79,163,0.22)]
+              backdrop-blur-2xl
+              "
+            >
+              <nav className="grid gap-2">
+                <a href="/astrologers" className="rounded-2xl bg-pink-100/70 px-4 py-3">Astrologers</a>
+                <a href="/horoscope" className="rounded-2xl bg-pink-100/70 px-4 py-3">Horoscope</a>
+                <a href="/compatibility" className="rounded-2xl bg-pink-100/70 px-4 py-3">Compatibility</a>
+                <a href="/chat" className="rounded-2xl bg-pink-100/70 px-4 py-3">AI Chat</a>
+                <a href="/kundli" className="rounded-2xl bg-pink-100/70 px-4 py-3">Kundli</a>
+                <a href="/about" className="rounded-2xl bg-pink-100/70 px-4 py-3">About</a>
+                {isLoggedIn && (
+                  <a href="/wallet" className="rounded-2xl bg-pink-100/70 px-4 py-3">Wallet</a>
+                )}
+              </nav>
+            </div>
+          </details>
         </div>
 
       </div>
-
-      {menuOpen && (
-        <div
-          className="
-          mt-2
-          rounded-3xl
-          border
-          border-white/10
-          bg-black/80
-          backdrop-blur-2xl
-          p-4
-          md:hidden
-          "
-        >
-          <div className="grid gap-2 text-sm font-semibold text-slate-200">
-            <Link href="/astrologers" onClick={() => setMenuOpen(false)} className="rounded-2xl bg-white/5 px-4 py-3">Astrologers</Link>
-            <Link href="/horoscope" onClick={() => setMenuOpen(false)} className="rounded-2xl bg-white/5 px-4 py-3">Horoscope</Link>
-            <Link href="/compatibility" onClick={() => setMenuOpen(false)} className="rounded-2xl bg-white/5 px-4 py-3">Compatibility</Link>
-            <Link href="/chat" onClick={() => setMenuOpen(false)} className="rounded-2xl bg-white/5 px-4 py-3">AI Chat</Link>
-            <Link href="/kundli" onClick={() => setMenuOpen(false)} className="rounded-2xl bg-white/5 px-4 py-3">Kundli</Link>
-            <Link href="/about" onClick={() => setMenuOpen(false)} className="rounded-2xl bg-white/5 px-4 py-3">About</Link>
-            {isLoggedIn && (
-              <Link href="/wallet" onClick={() => setMenuOpen(false)} className="rounded-2xl bg-white/5 px-4 py-3">Wallet</Link>
-            )}
-          </div>
-        </div>
-      )}
 
     </motion.header>
 

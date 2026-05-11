@@ -158,10 +158,10 @@ export default function KundliPage() {
 
   if (loading) {
     return (
-      <main className="min-h-screen bg-[#0F0F10] text-white flex items-center justify-center px-6">
+      <main className="min-h-screen bg-transparent text-[#2f1938] flex items-center justify-center px-6">
         <div className="text-center">
           <div className="mx-auto h-14 w-14 rounded-full border-2 border-orange-300 border-t-transparent animate-spin" />
-          <p className="mt-6 text-slate-300">
+          <p className="mt-6 text-[#5c3b66]">
             Preparing your birth chart...
           </p>
         </div>
@@ -174,14 +174,14 @@ export default function KundliPage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#0F0F10] text-white overflow-hidden">
+    <main className="min-h-screen bg-transparent text-[#2f1938] overflow-hidden">
       <div className="absolute left-[-180px] top-[-180px] h-[520px] w-[520px] rounded-full bg-purple-500/20 blur-[130px]" />
       <div className="absolute right-[-160px] bottom-[-160px] h-[460px] w-[460px] rounded-full bg-orange-400/15 blur-[120px]" />
 
-      <section className="relative z-10 mx-auto max-w-7xl px-6 py-8 md:px-10">
-        <header className="flex flex-col gap-5 border-b border-white/10 pb-8 md:flex-row md:items-end md:justify-between">
+      <section className="relative z-10 mx-auto max-w-7xl px-6 pt-32 pb-8 md:px-10">
+        <header className="flex flex-col gap-5 border-b border-pink-200/70 pb-8 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="inline-flex rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300">
+            <p className="inline-flex rounded-full border border-pink-200/70 bg-white/70 px-4 py-2 text-sm text-[#5c3b66]">
               {isDemo ? "Demo Kundli" : "Saved Kundli"}
             </p>
 
@@ -189,7 +189,7 @@ export default function KundliPage() {
               {profile.full_name}&apos;s Birth Chart
             </h1>
 
-            <p className="mt-3 max-w-2xl text-slate-400">
+            <p className="mt-3 max-w-2xl text-[#8b6a95]">
               A personalized snapshot generated from your saved birth details.
             </p>
           </div>
@@ -197,7 +197,7 @@ export default function KundliPage() {
           <div className="flex flex-wrap gap-3">
             <Link
               href="/onboarding"
-              className="rounded-full border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+              className="rounded-full border border-pink-200/70 bg-white/70 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
             >
               Edit Details
             </Link>
@@ -212,7 +212,7 @@ export default function KundliPage() {
         </header>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[0.8fr_1.2fr]">
-          <aside className="rounded-[32px] border border-white/10 bg-white/[0.04] p-6">
+          <aside className="rounded-[32px] border border-pink-200/70 bg-white/75 p-6">
             <h2 className="text-3xl font-black">
               Birth Details
             </h2>
@@ -236,20 +236,20 @@ export default function KundliPage() {
               />
             </div>
 
-            <div className="mt-6 rounded-3xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-orange-400/10 p-5">
+            <div className="mt-6 rounded-3xl border border-pink-200/70 bg-gradient-to-br from-purple-500/15 to-orange-400/10 p-5">
               <p className="text-sm uppercase tracking-[0.22em] text-orange-200">
                 Today&apos;s Focus
               </p>
               <h3 className="mt-3 text-2xl font-black">
                 {chart.focus}
               </h3>
-              <p className="mt-3 text-sm leading-relaxed text-slate-300">
+              <p className="mt-3 text-sm leading-relaxed text-[#5c3b66]">
                 Give this area a little more attention today. Small decisions here can shift the whole week.
               </p>
             </div>
           </aside>
 
-          <section className="rounded-[32px] border border-white/10 bg-gradient-to-br from-purple-500/15 via-pink-500/10 to-orange-400/10 p-6 md:p-8">
+          <section className="rounded-[32px] border border-pink-200/70 bg-gradient-to-br from-purple-500/15 via-pink-500/10 to-orange-400/10 p-6 md:p-8">
             <div className="grid gap-4 md:grid-cols-3">
               <ChartCard
                 label="Sun Sign"
@@ -286,7 +286,7 @@ export default function KundliPage() {
               />
             </div>
 
-            <div className="mt-6 rounded-[32px] border border-white/10 bg-black/25 p-6 md:p-8">
+            <div className="mt-6 rounded-[32px] border border-pink-200/70 bg-pink-50/75 p-6 md:p-8">
               <p className="text-sm uppercase tracking-[0.22em] text-pink-200">
                 Kundli Reading
               </p>
@@ -295,11 +295,11 @@ export default function KundliPage() {
                 Your chart points toward {chart.strength.toLowerCase()}.
               </h2>
 
-              <p className="mt-5 leading-relaxed text-slate-300">
+              <p className="mt-5 leading-relaxed text-[#5c3b66]">
                 With {chart.sun} as the outer expression and {chart.moon} shaping the emotional layer, your best growth comes from balancing instinct with patience. The {chart.ascendant} ascendant gives your path a distinct presence: people may notice your energy before they understand your intentions.
               </p>
 
-              <p className="mt-4 leading-relaxed text-slate-300">
+              <p className="mt-4 leading-relaxed text-[#5c3b66]">
                 This is a lightweight generated reading, not a full astronomical chart engine yet. The important product piece is now connected: your saved profile feeds the Kundli experience and can be edited from onboarding.
               </p>
             </div>
@@ -318,8 +318,8 @@ function Detail({
   value: string;
 }) {
   return (
-    <div className="rounded-3xl border border-white/10 bg-black/20 p-4">
-      <p className="text-sm text-slate-500">
+    <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-4">
+      <p className="text-sm text-[#8b6a95]">
         {label}
       </p>
       <p className="mt-2 font-semibold capitalize text-slate-100">
@@ -339,14 +339,14 @@ function ChartCard({
   text: string;
 }) {
   return (
-    <div className="rounded-[28px] border border-white/10 bg-black/25 p-5">
-      <p className="text-sm text-slate-400">
+    <div className="rounded-[28px] border border-pink-200/70 bg-pink-50/75 p-5">
+      <p className="text-sm text-[#8b6a95]">
         {label}
       </p>
       <h3 className="mt-3 text-3xl font-black">
         {value}
       </h3>
-      <p className="mt-3 min-h-10 text-sm leading-relaxed text-slate-400">
+      <p className="mt-3 min-h-10 text-sm leading-relaxed text-[#8b6a95]">
         {text}
       </p>
     </div>

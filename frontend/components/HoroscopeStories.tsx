@@ -67,7 +67,7 @@ export default function HoroscopeStories() {
         left-[-100px]
         w-[400px]
         h-[400px]
-        bg-pink-500/10
+        bg-pink-300/30
         blur-[120px]
         rounded-full
         "
@@ -129,10 +129,10 @@ export default function HoroscopeStories() {
             py-4
             rounded-full
             border
-            border-white/10
-            bg-white/5
-            text-white
-            hover:bg-white/10
+            border-pink-200/70
+            bg-white/80
+            text-[#5c3b66]
+            hover:bg-white
             transition-all
             duration-300
             "
@@ -164,11 +164,7 @@ export default function HoroscopeStories() {
 
             <motion.div
               key={index}
-
-              initial={{
-                opacity: 0,
-                y: 30,
-              }}
+              initial={false}
 
               animate={{
                 opacity: 1,
@@ -186,7 +182,7 @@ export default function HoroscopeStories() {
               rounded-[28px]
               sm:rounded-[36px]
               border
-              border-white/10
+              border-pink-200/70
               bg-gradient-to-br
               ${story.color}
               p-5
@@ -207,7 +203,7 @@ export default function HoroscopeStories() {
                 right-[-80px]
                 w-[180px]
                 h-[180px]
-                bg-white/10
+                bg-pink-100/60
                 blur-[80px]
                 rounded-full
                 "
@@ -266,7 +262,7 @@ export default function HoroscopeStories() {
                       <p
                         className="
                         text-xs
-                        text-slate-300
+                        text-[#6d4b79]
                         "
                       >
                         Anonymous confession
@@ -281,7 +277,7 @@ export default function HoroscopeStories() {
                     px-4
                     py-2
                     rounded-full
-                    bg-white/10
+                    bg-white/70
                     backdrop-blur-xl
                     text-xs
                     font-semibold
@@ -302,7 +298,7 @@ export default function HoroscopeStories() {
                     px-4
                     py-2
                     rounded-full
-                    bg-white/10
+                    bg-white/70
                     backdrop-blur-xl
                     text-sm
                     font-semibold
@@ -335,7 +331,7 @@ export default function HoroscopeStories() {
                     items-center
                     gap-5
                     text-sm
-                    text-slate-200
+                    text-[#4a2d57]
                     "
                   >
 
@@ -383,8 +379,8 @@ export default function HoroscopeStories() {
       </div>
 
       {selectedStory && (
-        <div className="fixed inset-0 z-[80] flex items-center justify-center bg-black/70 px-4 sm:px-6 backdrop-blur-xl">
-          <div className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-[28px] sm:rounded-[36px] border border-white/10 bg-[#111114] p-5 sm:p-7 text-white shadow-[0_30px_120px_rgba(0,0,0,0.5)]">
+        <div className="fixed inset-0 z-[80] flex items-center justify-center bg-white/55 px-4 sm:px-6 backdrop-blur-xl">
+          <div className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-[28px] sm:rounded-[36px] border border-pink-200/70 bg-white p-5 sm:p-7 text-[#2f1938] shadow-[0_24px_60px_rgba(255,79,163,0.18)]">
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="text-sm font-semibold text-pink-300">
@@ -393,31 +389,31 @@ export default function HoroscopeStories() {
                 <h3 className="mt-3 text-3xl sm:text-4xl font-black leading-tight">
                   {selectedStory.title}
                 </h3>
-                <p className="mt-3 text-sm text-slate-400">
+                <p className="mt-3 text-sm text-[#8b6a95]">
                   Shared anonymously by {selectedStory.user}
                 </p>
               </div>
 
               <button
                 onClick={() => setSelectedStory(null)}
-                className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm"
+                className="rounded-full border border-pink-200/70 bg-pink-100/60 px-4 py-2 text-sm"
               >
                 Close
               </button>
             </div>
 
-            <p className="mt-7 leading-relaxed text-slate-300">
+            <p className="mt-7 leading-relaxed text-[#5c3b66]">
               The signs were there before the message arrived: strange timing, repeated numbers, and that one song showing up everywhere. This confession is a reminder to pay attention to patterns, but also to ask better questions before calling everything destiny.
             </p>
 
-            <p className="mt-4 leading-relaxed text-slate-300">
+            <p className="mt-4 leading-relaxed text-[#5c3b66]">
               If this sounds familiar, take the reading as a mirror. What are you hoping the universe confirms, and what truth are you avoiding because it would require a decision?
             </p>
 
             <div className="mt-7 grid gap-3 md:grid-cols-2">
               <button
                 onClick={() => setSelectedStory(null)}
-                className="rounded-2xl border border-white/10 bg-white/5 px-5 py-4 font-semibold"
+                className="rounded-2xl border border-pink-200/70 bg-pink-100/60 px-5 py-4 font-semibold"
               >
                 Keep Browsing
               </button>

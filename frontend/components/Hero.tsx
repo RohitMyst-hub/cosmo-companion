@@ -82,7 +82,7 @@ export default function Hero() {
         className="
         absolute
         inset-0
-        bg-[radial-gradient(circle_at_top,rgba(168,85,247,0.14),transparent_45%)]
+        bg-[radial-gradient(circle_at_top,rgba(255,127,190,0.22),transparent_48%)]
         "
       />
 
@@ -104,7 +104,7 @@ export default function Hero() {
         h-[320px]
         sm:w-[450px]
         sm:h-[450px]
-        bg-purple-500/20
+        bg-[#c8b6ff]/40
         rounded-full
         blur-[140px]
         "
@@ -127,7 +127,7 @@ export default function Hero() {
         h-[320px]
         sm:w-[450px]
         sm:h-[450px]
-        bg-orange-400/10
+        bg-[#7cc8ff]/25
         rounded-full
         blur-[140px]
         "
@@ -148,7 +148,7 @@ export default function Hero() {
 
         {/* LEFT SIDE */}
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
           className="relative z-20"
@@ -165,10 +165,10 @@ export default function Hero() {
             rounded-full
             bg-white/5
             border
-            border-white/10
+            border-pink-200/70
             backdrop-blur-xl
             text-sm
-            text-slate-300
+            text-[#5c3b66]
             "
           >
             ✨ Trusted by 69 users
@@ -223,7 +223,7 @@ export default function Hero() {
             text-base
             sm:text-lg
             md:text-xl
-            text-slate-400
+            text-[#5c3b66]
             leading-relaxed
             "
           >
@@ -278,11 +278,11 @@ export default function Hero() {
               py-3.5
               sm:py-4
               rounded-full
-              bg-white/5
+              bg-white/75
               border
-              border-white/10
+              border-pink-200/70
               backdrop-blur-xl
-              text-white
+              text-[#5c3b66]
               font-semibold
               hover:bg-white/10
               transition-all
@@ -312,7 +312,7 @@ export default function Hero() {
                 5M+
               </h2>
 
-              <p className="text-slate-400 mt-2">
+              <p className="text-[#8b6a95] mt-2">
                 Active Users
               </p>
             </div>
@@ -322,7 +322,7 @@ export default function Hero() {
                 4.9★
               </h2>
 
-              <p className="text-slate-400 mt-2">
+              <p className="text-[#8b6a95] mt-2">
                 App Rating
               </p>
             </div>
@@ -332,7 +332,7 @@ export default function Hero() {
                 24/7
               </h2>
 
-              <p className="text-slate-400 mt-2">
+              <p className="text-[#8b6a95] mt-2">
                 Live Astrologers
               </p>
             </div>
@@ -343,7 +343,7 @@ export default function Hero() {
 
         {/* RIGHT SIDE */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.92 }}
+          initial={false}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8 }}
           className="
@@ -363,9 +363,9 @@ export default function Hero() {
             max-w-lg
             rounded-[28px]
             sm:rounded-[40px]
-            bg-white/5
+            bg-white/75
             border
-            border-white/10
+            border-pink-200/70
             backdrop-blur-2xl
             p-5
             sm:p-8
@@ -402,7 +402,7 @@ export default function Hero() {
                   {currentZodiac.sign}
                 </h3>
 
-                <p className="text-green-400 text-base mt-1">
+                <p className="text-emerald-500 text-base mt-1">
                   ● Online Now
                 </p>
 
@@ -416,9 +416,9 @@ export default function Hero() {
               mt-6
               rounded-[24px]
               sm:rounded-[32px]
-              bg-black/20
+              bg-white/70
               border
-              border-white/10
+              border-pink-200/70
               p-6
               sm:p-8
               relative
@@ -432,8 +432,8 @@ export default function Hero() {
                 absolute
                 inset-0
                 bg-gradient-to-t
-                from-black
-                via-black/60
+                from-white/50
+                via-white/20
                 to-transparent
                 z-10
                 "
@@ -448,7 +448,7 @@ export default function Hero() {
                   sm:text-3xl
                   font-bold
                   leading-relaxed
-                  text-white
+                  text-[#5c3b66]
                   blur-[2px]
                   select-none
                   "
@@ -512,13 +512,13 @@ export default function Hero() {
                 sm:p-6
                 rounded-[20px]
                 sm:rounded-[28px]
-                bg-white/5
+                bg-white/80
                 border
-                border-white/10
+                border-pink-200/70
                 "
               >
 
-                <p className="text-slate-400 text-sm">
+                <p className="text-[#8b6a95] text-sm">
                   Compatibility
                 </p>
 
@@ -534,13 +534,13 @@ export default function Hero() {
                 sm:p-6
                 rounded-[20px]
                 sm:rounded-[28px]
-                bg-white/5
+                bg-white/80
                 border
-                border-white/10
+                border-pink-200/70
                 "
               >
 
-                <p className="text-slate-400 text-sm">
+                <p className="text-[#8b6a95] text-sm">
                   Lucky Number
                 </p>
 

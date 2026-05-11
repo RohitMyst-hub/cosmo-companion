@@ -68,7 +68,7 @@ export default function AstrologersPage() {
         left-[-100px]
         w-[400px]
         h-[400px]
-        bg-purple-500/10
+        bg-[#c8b6ff]/30
         blur-[120px]
         rounded-full
         "
@@ -143,10 +143,10 @@ export default function AstrologersPage() {
             py-4
             rounded-full
             border
-            border-white/10
-            bg-white/5
-            text-white
-            hover:bg-white/10
+            border-pink-200/70
+            bg-white/80
+            text-[#5c3b66]
+            hover:bg-white
             transition-all
             duration-300
             "
@@ -178,11 +178,7 @@ export default function AstrologersPage() {
 
             <motion.div
               key={index}
-
-              initial={{
-                opacity: 0,
-                y: 30,
-              }}
+              initial={false}
 
               animate={{
                 opacity: 1,
@@ -200,7 +196,7 @@ export default function AstrologersPage() {
               rounded-[28px]
               sm:rounded-[36px]
               border
-              border-white/10
+              border-pink-200/70
               bg-gradient-to-br
               ${astro.color}
               p-4
@@ -220,7 +216,7 @@ export default function AstrologersPage() {
                 right-[-60px]
                 w-[160px]
                 h-[160px]
-                bg-white/10
+                bg-pink-100/60
                 blur-[70px]
                 rounded-full
                 "
@@ -271,7 +267,7 @@ export default function AstrologersPage() {
                       ${
                         astro.online
                           ? "bg-green-500 text-white"
-                          : "bg-white/10 text-white"
+                          : "bg-white/70 text-[#5c3b66]"
                       }
                       `}
                     >
@@ -312,7 +308,7 @@ export default function AstrologersPage() {
                       <p
                         className="
                         mt-2
-                        text-slate-300
+                        text-[#6d4b79]
                         text-sm
                         "
                       >
@@ -326,7 +322,7 @@ export default function AstrologersPage() {
                       px-3
                       py-2
                       rounded-2xl
-                      bg-white/10
+                      bg-white/70
                       text-sm
                       font-semibold
                       "
@@ -341,9 +337,9 @@ export default function AstrologersPage() {
                     className="
                     mt-6
                     rounded-2xl
-                    bg-white/10
+                    bg-white/80
                     border
-                    border-white/10
+                    border-pink-200/70
                     p-4
                     "
                   >
@@ -351,7 +347,7 @@ export default function AstrologersPage() {
                     <p
                       className="
                       text-sm
-                      text-slate-200
+                      text-[#4a2d57]
                       leading-relaxed
                       "
                     >
@@ -374,7 +370,7 @@ export default function AstrologersPage() {
 
                       <p
                         className="
-                        text-slate-400
+                        text-[#8b6a95]
                         text-xs
                         "
                       >
@@ -397,7 +393,7 @@ export default function AstrologersPage() {
 
                       <p
                         className="
-                        text-slate-400
+                        text-[#8b6a95]
                         text-xs
                         "
                       >

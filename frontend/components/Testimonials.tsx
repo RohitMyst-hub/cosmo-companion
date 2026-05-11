@@ -67,7 +67,7 @@ export default function Testimonials() {
         -translate-y-1/2
         w-[500px]
         h-[500px]
-        bg-pink-500/10
+        bg-pink-300/30
         blur-[90px]
         rounded-full
         "
@@ -144,11 +144,7 @@ export default function Testimonials() {
 
             <motion.div
               key={index}
-
-              initial={{
-                opacity: 0,
-                y: 40,
-              }}
+              initial={false}
 
               whileInView={{
                 opacity: 1,
@@ -166,8 +162,8 @@ export default function Testimonials() {
               relative
               overflow-hidden
               border
-              border-white/10
-              bg-white/[0.05]
+              border-pink-200/70
+              bg-white/75
               backdrop-blur-md
               rounded-[24px]
               sm:rounded-[30px]
@@ -177,7 +173,7 @@ export default function Testimonials() {
               min-w-[82vw]
               sm:min-w-[320px]
               flex-shrink-0
-              shadow-[0_10px_40px_rgba(0,0,0,0.2)]
+              shadow-[0_10px_35px_rgba(255,79,163,0.15)]
 
               ${
                 index % 2 === 0
@@ -195,7 +191,7 @@ export default function Testimonials() {
                 right-[-40px]
                 w-[120px]
                 h-[120px]
-                bg-pink-500/10
+                bg-pink-200/50
                 blur-[60px]
                 rounded-full
                 "
@@ -242,7 +238,7 @@ export default function Testimonials() {
                     <p
                       className="
                       text-xs
-                      text-slate-400
+                      text-[#8b6a95]
                       "
                     >
                       2 mins ago
@@ -257,9 +253,9 @@ export default function Testimonials() {
                   className="
                   mt-6
                   rounded-2xl
-                  bg-white/5
+                  bg-white/80
                   border
-                  border-white/5
+                  border-pink-200/70
                   p-5
                   "
                 >
@@ -268,7 +264,7 @@ export default function Testimonials() {
                     className="
                     text-lg
                     leading-relaxed
-                    text-slate-100
+                    text-[#4a2d57]
                     "
                   >
                     {review.text}
@@ -284,7 +280,7 @@ export default function Testimonials() {
                   items-center
                   gap-5
                   text-sm
-                  text-slate-400
+                  text-[#8b6a95]
                   "
                 >
 

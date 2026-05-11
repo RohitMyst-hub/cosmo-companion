@@ -81,7 +81,7 @@ export default function HoroscopePage() {
         left-[-100px]
         w-[400px]
         h-[400px]
-        bg-purple-500/20
+        bg-[#c8b6ff]/35
         blur-[120px]
         rounded-full
         "
@@ -94,7 +94,7 @@ export default function HoroscopePage() {
         right-[-100px]
         w-[400px]
         h-[400px]
-        bg-pink-500/20
+        bg-pink-300/35
         blur-[120px]
         rounded-full
         "
@@ -114,10 +114,10 @@ export default function HoroscopePage() {
             py-2
             rounded-full
             border
-            border-white/10
-            bg-white/5
+            border-pink-200/70
+            bg-white/80
             text-xs
-            text-slate-300
+            text-[#5c3b66]
             mb-6
             "
           >
@@ -154,7 +154,7 @@ export default function HoroscopePage() {
           <p
             className="
             mt-6
-            text-slate-400
+            text-[#6d4b79]
             text-base
             md:text-lg
             max-w-2xl
@@ -189,11 +189,7 @@ export default function HoroscopePage() {
 
             <motion.div
               key={index}
-
-              initial={{
-                opacity: 0,
-                y: 30,
-              }}
+              initial={false}
 
               animate={{
                 opacity: 1,
@@ -208,9 +204,9 @@ export default function HoroscopePage() {
               className={`
               relative
               overflow-hidden
-              rounded-[36px]
+              rounded-[30px]
               border
-              border-white/10
+              border-pink-200/70
               bg-gradient-to-br
               ${item.color}
               p-5
@@ -230,7 +226,7 @@ export default function HoroscopePage() {
                 right-[-60px]
                 w-[160px]
                 h-[160px]
-                bg-white/10
+                bg-pink-100/60
                 blur-[70px]
                 rounded-full
                 "
@@ -262,7 +258,7 @@ export default function HoroscopePage() {
 
                       <p
                         className="
-                        text-slate-300
+                        text-[#6d4b79]
                         text-xs
                         tracking-[0.2em]
                         uppercase
@@ -289,7 +285,7 @@ export default function HoroscopePage() {
                       w-12
                       h-12
                       rounded-2xl
-                      bg-white/10
+                      bg-white/70
                       backdrop-blur-xl
                       flex
                       items-center
@@ -319,7 +315,7 @@ export default function HoroscopePage() {
                   <p
                     className="
                     mt-4
-                    text-slate-200
+                    text-[#4a2d57]
                     text-sm
                     sm:text-base
                     leading-relaxed
@@ -340,7 +336,7 @@ export default function HoroscopePage() {
                     items-center
                     gap-5
                     text-sm
-                    text-slate-200
+                    text-[#4a2d57]
                     "
                   >
 

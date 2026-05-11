@@ -375,13 +375,13 @@ export default function CompatibilityPage() {
   }
 
   return (
-    <main className="relative min-h-screen overflow-hidden bg-[#0F0F10] px-6 py-24 text-white md:px-12">
+    <main className="relative min-h-screen overflow-hidden bg-transparent px-6 pb-24 pt-36 text-[#2f1938] md:px-12">
       <div className="absolute left-[-100px] top-[-200px] h-[500px] w-[500px] rounded-full bg-purple-500/20 blur-[120px]" />
       <div className="absolute bottom-[-200px] right-[-100px] h-[500px] w-[500px] rounded-full bg-pink-500/20 blur-[120px]" />
 
       <div className="relative z-10 mx-auto max-w-5xl">
         {step !== 4 && (
-          <div className="mb-8 rounded-full border border-white/10 bg-white/5 p-2">
+          <div className="mb-8 rounded-full border border-pink-200/70 bg-white/70 p-2">
             <div
               className="h-3 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 transition-all"
               style={{
@@ -393,11 +393,11 @@ export default function CompatibilityPage() {
 
         {step === 1 && (
           <motion.section
-            initial={{ opacity: 0, y: 30 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             className="text-center"
           >
-            <p className="inline-flex rounded-full border border-white/10 bg-white/5 px-5 py-2 text-sm text-slate-300">
+            <p className="inline-flex rounded-full border border-pink-200/70 bg-white/70 px-5 py-2 text-sm text-[#5c3b66]">
               Cosmic Compatibility
             </p>
 
@@ -409,7 +409,7 @@ export default function CompatibilityPage() {
               </span>
             </h1>
 
-            <p className="mx-auto mt-8 max-w-2xl text-lg text-slate-400">
+            <p className="mx-auto mt-8 max-w-2xl text-lg text-[#8b6a95]">
               Add names and birth dates for a more personal reading, then answer a fast emotional pattern quiz.
             </p>
 
@@ -446,11 +446,11 @@ export default function CompatibilityPage() {
         {step === 2 && (
           <motion.section
             key={currentQuestion}
-            initial={{ opacity: 0, x: 40 }}
+            initial={false}
             animate={{ opacity: 1, x: 0 }}
             className="mx-auto max-w-2xl text-center"
           >
-            <p className="mb-5 text-slate-500">
+            <p className="mb-5 text-[#8b6a95]">
               Question {currentQuestion + 1} / {randomQuestions.length}
             </p>
 
@@ -464,7 +464,7 @@ export default function CompatibilityPage() {
                   <button
                     key={option}
                     onClick={() => handleAnswer(index)}
-                    className="w-full rounded-3xl border border-white/10 bg-white/[0.04] p-6 text-xl transition hover:scale-[1.02] hover:bg-white/10"
+                    className="w-full rounded-3xl border border-pink-200/70 bg-white/75 p-6 text-xl transition hover:scale-[1.02] hover:bg-white/10"
                   >
                     {option}
                   </button>
@@ -476,7 +476,7 @@ export default function CompatibilityPage() {
 
         {step === 3 && (
           <motion.section
-            initial={{ opacity: 0 }}
+            initial={false}
             animate={{ opacity: 1 }}
             className="flex min-h-[60vh] flex-col items-center justify-center text-center"
           >
@@ -486,7 +486,7 @@ export default function CompatibilityPage() {
               Reading Cosmic Energy...
             </h2>
 
-            <p className="mt-5 text-lg text-slate-400">
+            <p className="mt-5 text-lg text-[#8b6a95]">
               Comparing attraction, communication, and emotional safety.
             </p>
           </motion.section>
@@ -494,11 +494,11 @@ export default function CompatibilityPage() {
 
         {step === 4 && showResult && (
           <motion.section
-            initial={{ opacity: 0, y: 40 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
-            className="rounded-[40px] border border-white/10 bg-gradient-to-br from-purple-500/10 via-pink-500/10 to-orange-500/10 p-7 text-center md:p-12"
+            className="rounded-[40px] border border-pink-200/70 bg-gradient-to-br from-purple-500/10 via-pink-500/10 to-orange-500/10 p-7 text-center md:p-12"
           >
-            <p className="text-slate-400">
+            <p className="text-[#8b6a95]">
               Compatibility Result
             </p>
 
@@ -510,7 +510,7 @@ export default function CompatibilityPage() {
               {result.compatibility}%
             </h2>
 
-            <p className="mt-5 text-2xl text-slate-300">
+            <p className="mt-5 text-2xl text-[#5c3b66]">
               {yourName || "You"} ({yourSign}) +{" "}
               {partnerName || "Partner"} ({partnerSign})
             </p>
@@ -545,7 +545,7 @@ export default function CompatibilityPage() {
               />
             </div>
 
-            <div className="mt-8 rounded-[32px] border border-white/10 bg-black/20 p-6 text-left">
+            <div className="mt-8 rounded-[32px] border border-pink-200/70 bg-pink-50/70 p-6 text-left">
               <p className="text-sm uppercase tracking-[0.22em] text-pink-200">
                 Best next move
               </p>
@@ -585,7 +585,7 @@ export default function CompatibilityPage() {
 
               <button
                 onClick={downloadCard}
-                className="rounded-full border border-white/10 bg-white/5 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
+                className="rounded-full border border-pink-200/70 bg-white/70 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
               >
                 Download Story Card
               </button>
@@ -601,14 +601,14 @@ export default function CompatibilityPage() {
 
               <Link
                 href="/astrologers"
-                className="rounded-full border border-white/10 bg-white/5 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
+                className="rounded-full border border-pink-200/70 bg-white/70 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
               >
                 Talk to Astrologer
               </Link>
 
               <button
                 onClick={restart}
-                className="rounded-full border border-white/10 bg-white/5 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
+                className="rounded-full border border-pink-200/70 bg-white/70 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
               >
                 Try Again
               </button>
@@ -638,8 +638,8 @@ function PersonCard({
   sign: string;
 }) {
   return (
-    <div className="rounded-[32px] border border-white/10 bg-white/[0.04] p-8 text-left">
-      <p className="mb-5 text-slate-400">
+    <div className="rounded-[32px] border border-pink-200/70 bg-white/75 p-8 text-left">
+      <p className="mb-5 text-[#8b6a95]">
         {label}
       </p>
       <div className="space-y-4">
@@ -649,7 +649,7 @@ function PersonCard({
             onNameChange(event.target.value)
           }
           placeholder={`${label} name`}
-          className="w-full rounded-2xl border border-white/10 bg-black/30 px-5 py-4 text-white outline-none placeholder:text-slate-500"
+          className="w-full rounded-2xl border border-pink-200/70 bg-pink-50/80 px-5 py-4 text-white outline-none placeholder:text-[#8b6a95]"
         />
         <input
           type="date"
@@ -657,20 +657,20 @@ function PersonCard({
           onChange={(event) =>
             onBirthDateChange(event.target.value)
           }
-          className="w-full rounded-2xl border border-white/10 bg-black/30 px-5 py-4 text-white outline-none"
+          className="w-full rounded-2xl border border-pink-200/70 bg-pink-50/80 px-5 py-4 text-white outline-none"
         />
       <select
           value={sign}
           onChange={(event) =>
             onSignChange(event.target.value)
           }
-        className="w-full rounded-2xl border border-white/10 bg-black/30 px-5 py-5 text-2xl font-bold outline-none"
+        className="w-full rounded-2xl border border-pink-200/70 bg-pink-50/80 px-5 py-5 text-2xl font-bold outline-none"
       >
         {zodiacSigns.map((sign) => (
           <option
             key={sign}
             value={sign}
-            className="bg-[#0F0F10]"
+            className="bg-transparent"
           >
             {sign}
           </option>
@@ -689,8 +689,8 @@ function ScoreCard({
   value: number;
 }) {
   return (
-    <div className="rounded-3xl border border-white/10 bg-black/20 p-6">
-      <p className="text-slate-400">
+    <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-6">
+      <p className="text-[#8b6a95]">
         {label}
       </p>
       <h3 className="mt-3 text-4xl font-black">
@@ -714,11 +714,11 @@ function InsightCard({
   value: string;
 }) {
   return (
-    <div className="rounded-3xl border border-white/10 bg-black/20 p-6">
-      <p className="text-sm uppercase tracking-[0.18em] text-slate-500">
+    <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-6">
+      <p className="text-sm uppercase tracking-[0.18em] text-[#8b6a95]">
         {label}
       </p>
-      <p className="mt-3 leading-relaxed text-slate-300">
+      <p className="mt-3 leading-relaxed text-[#5c3b66]">
         {value}
       </p>
     </div>

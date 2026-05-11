@@ -104,13 +104,13 @@ export default function OnboardingPage() {
   }
 
   return (
-    <main className="min-h-screen cosmic-gradient flex items-center justify-center p-8">
-      <div className="cosmic-card max-w-xl w-full p-8">
+    <main className="min-h-screen bg-transparent text-[#2f1938] flex items-center justify-center px-6 pb-20 pt-36">
+      <div className="max-w-xl w-full rounded-[40px] border border-pink-200/70 bg-white/75 p-8 shadow-[0_20px_80px_rgba(255,79,163,0.18)] backdrop-blur-2xl">
         <h1 className="text-5xl font-bold">
           Your Cosmic Profile ✨
         </h1>
 
-        <p className="text-slate-400 mt-4">
+        <p className="text-[#8b6a95] mt-4">
           Help us personalize your spiritual experience.
         </p>
 
@@ -121,7 +121,7 @@ export default function OnboardingPage() {
             onChange={(e) =>
               updateField("fullName", e.target.value)
             }
-            className="w-full bg-[#141929] border border-white/10 rounded-xl px-4 py-3 outline-none"
+            className="w-full bg-white/80 border border-pink-200/70 rounded-xl px-4 py-3 outline-none"
           />
 
           <input
@@ -130,7 +130,7 @@ export default function OnboardingPage() {
             onChange={(e) =>
               updateField("birthDate", e.target.value)
             }
-            className="w-full bg-[#141929] border border-white/10 rounded-xl px-4 py-3 outline-none"
+            className="w-full bg-white/80 border border-pink-200/70 rounded-xl px-4 py-3 outline-none"
           />
 
           <input
@@ -139,7 +139,7 @@ export default function OnboardingPage() {
             onChange={(e) =>
               updateField("birthTime", e.target.value)
             }
-            className="w-full bg-[#141929] border border-white/10 rounded-xl px-4 py-3 outline-none"
+            className="w-full bg-white/80 border border-pink-200/70 rounded-xl px-4 py-3 outline-none"
           />
 
           <input
@@ -148,7 +148,7 @@ export default function OnboardingPage() {
             onChange={(e) =>
               updateField("birthPlace", e.target.value)
             }
-            className="w-full bg-[#141929] border border-white/10 rounded-xl px-4 py-3 outline-none"
+            className="w-full bg-white/80 border border-pink-200/70 rounded-xl px-4 py-3 outline-none"
           />
 
           <select
@@ -156,7 +156,7 @@ export default function OnboardingPage() {
             onChange={(e) =>
               updateField("gender", e.target.value)
             }
-            className="w-full bg-[#141929] border border-white/10 rounded-xl px-4 py-3 outline-none"
+            className="w-full bg-white/80 border border-pink-200/70 rounded-xl px-4 py-3 outline-none"
           >
             <option value="">Select Gender</option>
             <option value="male">Male</option>
@@ -173,7 +173,7 @@ export default function OnboardingPage() {
           <button
             onClick={handleContinue}
             disabled={loading}
-            className="w-full bg-violet-500 hover:bg-violet-400 transition rounded-xl py-3 font-medium mt-4 disabled:cursor-not-allowed disabled:opacity-60"
+            className="w-full bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 text-white transition rounded-xl py-3 font-medium mt-4 disabled:cursor-not-allowed disabled:opacity-60"
           >
             Continue ✨
           </button>

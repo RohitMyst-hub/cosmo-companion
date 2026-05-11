@@ -14,8 +14,8 @@ export default function MobileApp() {
       rounded-[28px]
       sm:rounded-[48px]
       border
-      border-white/10
-      bg-white/5
+      border-pink-200/70
+      bg-white/80
       backdrop-blur-2xl
       overflow-hidden
       relative
@@ -28,7 +28,7 @@ export default function MobileApp() {
         right-[-100px]
         w-[300px]
         h-[300px]
-        bg-purple-500/20
+        bg-[#c8b6ff]/35
         blur-[120px]
         rounded-full
         " />
@@ -49,7 +49,7 @@ export default function MobileApp() {
           z-10
           ">
 
-            <p className="text-purple-400 font-semibold">
+            <p className="text-pink-500 font-semibold">
               MOBILE EXPERIENCE ✨
             </p>
 
@@ -74,7 +74,7 @@ export default function MobileApp() {
             </h2>
 
             <p className="
-            text-slate-400
+            text-[#6d4b79]
             text-base
             sm:text-lg
             leading-relaxed
@@ -112,9 +112,9 @@ export default function MobileApp() {
                   px-5
                   py-3
                   rounded-full
-                  bg-white/5
+                  bg-white/75
                   border
-                  border-white/10
+                  border-pink-200/70
                   text-sm
                   "
                 >
@@ -137,9 +137,9 @@ export default function MobileApp() {
               px-7
               py-4
               rounded-2xl
-              bg-black
+              bg-white
               border
-              border-white/10
+              border-pink-200/70
               flex
               items-center
               gap-4
@@ -154,7 +154,7 @@ export default function MobileApp() {
 
                 <div className="text-left">
 
-                  <p className="text-xs text-slate-400">
+                  <p className="text-xs text-[#8b6a95]">
                     Download on the
                   </p>
 
@@ -170,9 +170,9 @@ export default function MobileApp() {
               px-7
               py-4
               rounded-2xl
-              bg-black
+              bg-white
               border
-              border-white/10
+              border-pink-200/70
               flex
               items-center
               gap-4
@@ -187,7 +187,7 @@ export default function MobileApp() {
 
                 <div className="text-left">
 
-                  <p className="text-xs text-slate-400">
+                  <p className="text-xs text-[#8b6a95]">
                     GET IT ON
                   </p>
 
@@ -231,10 +231,10 @@ export default function MobileApp() {
               sm:h-[650px]
               rounded-[36px]
               sm:rounded-[50px]
-              bg-black
+              bg-white
               border-[8px]
               sm:border-[10px]
-              border-neutral-800
+              border-pink-200
               shadow-[0_30px_120px_rgba(168,85,247,0.35)]
               overflow-hidden
               relative
@@ -369,11 +369,11 @@ export default function MobileApp() {
                   <div className="
                   mt-5
                   rounded-2xl
-                  bg-black/20
+                  bg-white/70
                   p-4
                   text-sm
                   leading-relaxed
-                  text-slate-300
+                  text-[#5c3b66]
                   ">
                     “Your emotional energy is changing positively this week.”
                   </div>

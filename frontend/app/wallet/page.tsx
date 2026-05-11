@@ -35,14 +35,14 @@ export default function WalletPage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#0F0F10] text-white overflow-hidden">
+    <main className="min-h-screen bg-transparent text-[#2f1938] overflow-hidden">
       <div className="absolute left-[-180px] top-[-180px] h-[520px] w-[520px] rounded-full bg-purple-500/20 blur-[130px]" />
       <div className="absolute right-[-160px] bottom-[-160px] h-[460px] w-[460px] rounded-full bg-orange-400/15 blur-[120px]" />
 
-      <section className="relative z-10 mx-auto max-w-6xl px-6 py-10 md:px-10">
-        <header className="flex flex-col gap-5 border-b border-white/10 pb-8 md:flex-row md:items-end md:justify-between">
+      <section className="relative z-10 mx-auto max-w-6xl px-6 pt-32 pb-10 md:px-10">
+        <header className="flex flex-col gap-5 border-b border-pink-200/70 pb-8 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="inline-flex rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300">
+            <p className="inline-flex rounded-full border border-pink-200/70 bg-white/70 px-4 py-2 text-sm text-[#5c3b66]">
               Demo wallet
             </p>
 
@@ -50,7 +50,7 @@ export default function WalletPage() {
               Wallet
             </h1>
 
-            <p className="mt-3 max-w-2xl text-slate-400">
+            <p className="mt-3 max-w-2xl text-[#8b6a95]">
               Add demo balance, review session charges, and keep astrologer chats feeling like a real paid flow.
             </p>
           </div>
@@ -64,7 +64,7 @@ export default function WalletPage() {
         </header>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[0.8fr_1.2fr]">
-          <section className="rounded-[36px] border border-white/10 bg-gradient-to-br from-purple-500/20 via-pink-500/10 to-orange-400/10 p-8">
+          <section className="rounded-[36px] border border-pink-200/70 bg-gradient-to-br from-purple-500/20 via-pink-500/10 to-orange-400/10 p-8">
             <p className="text-sm uppercase tracking-[0.22em] text-pink-200">
               Available Balance
             </p>
@@ -73,7 +73,7 @@ export default function WalletPage() {
               Rs {balance}
             </h2>
 
-            <p className="mt-5 text-slate-300">
+            <p className="mt-5 text-[#5c3b66]">
               This is a simulated wallet for development. No real payment is collected.
             </p>
 
@@ -82,7 +82,7 @@ export default function WalletPage() {
                 <button
                   key={amount}
                   onClick={() => addMoney(amount)}
-                  className="rounded-2xl border border-white/10 bg-white px-5 py-4 font-black text-black transition hover:scale-[1.02]"
+                  className="rounded-2xl border border-pink-200/70 bg-white px-5 py-4 font-black text-black transition hover:scale-[1.02]"
                 >
                   Add Rs {amount}
                 </button>
@@ -90,10 +90,10 @@ export default function WalletPage() {
             </div>
           </section>
 
-          <section className="rounded-[36px] border border-white/10 bg-white/[0.04] p-6">
+          <section className="rounded-[36px] border border-pink-200/70 bg-white/75 p-6">
             <div className="flex items-center justify-between gap-4">
               <div>
-                <p className="text-sm uppercase tracking-[0.22em] text-slate-500">
+                <p className="text-sm uppercase tracking-[0.22em] text-[#8b6a95]">
                   Ledger
                 </p>
                 <h2 className="mt-2 text-3xl font-black">
@@ -104,7 +104,7 @@ export default function WalletPage() {
 
             <div className="mt-6 space-y-3">
               {transactions.length === 0 && (
-                <div className="rounded-3xl border border-white/10 bg-black/20 p-5 text-slate-400">
+                <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5 text-[#8b6a95]">
                   No transactions yet. Add demo balance or finish an astrologer session.
                 </div>
               )}
@@ -112,14 +112,14 @@ export default function WalletPage() {
               {transactions.map((transaction) => (
                 <div
                   key={transaction.id}
-                  className="rounded-3xl border border-white/10 bg-black/20 p-5"
+                  className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5"
                 >
                   <div className="flex items-start justify-between gap-4">
                     <div>
                       <h3 className="font-bold">
                         {transaction.title}
                       </h3>
-                      <p className="mt-1 text-sm text-slate-500">
+                      <p className="mt-1 text-sm text-[#8b6a95]">
                         {new Date(
                           transaction.createdAt
                         ).toLocaleString()}

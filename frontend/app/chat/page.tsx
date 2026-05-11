@@ -314,14 +314,14 @@ export default function ChatPage() {
   }
 
   return (
-    <main className="min-h-screen bg-[#0F0F10] text-white overflow-hidden">
+    <main className="min-h-screen bg-transparent text-[#2f1938] overflow-hidden">
       <div className="absolute left-[-160px] top-[-180px] h-[480px] w-[480px] rounded-full bg-violet-500/20 blur-[130px]" />
       <div className="absolute right-[-180px] bottom-[-160px] h-[440px] w-[440px] rounded-full bg-pink-500/15 blur-[120px]" />
 
-      <section className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col px-5 py-6 md:px-10">
-        <header className="flex flex-col gap-5 border-b border-white/10 pb-6 md:flex-row md:items-end md:justify-between">
+      <section className="relative z-10 mx-auto flex min-h-screen max-w-7xl flex-col px-5 pt-32 pb-6 md:px-10">
+        <header className="flex flex-col gap-5 border-b border-pink-200/70 pb-6 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300">
+            <p className="inline-flex items-center gap-2 rounded-full border border-pink-200/70 bg-white/70 px-4 py-2 text-sm text-[#5c3b66]">
               <Icon name="sparkles" />
               {activeAstrologer
                 ? "Astrologer session"
@@ -334,7 +334,7 @@ export default function ChatPage() {
                 : "Cosmic Chat"}
             </h1>
 
-            <p className="mt-3 max-w-2xl text-slate-400">
+            <p className="mt-3 max-w-2xl text-[#8b6a95]">
               {isSignedIn || isDemo
                 ? "Your readings are saved on this device so you can continue the conversation."
                 : `Ask freely for ${Math.max(
@@ -358,7 +358,7 @@ export default function ChatPage() {
                       : `Give me guidance about ${item.toLowerCase()}`
                   )
                 }
-                className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300 transition hover:bg-white/10"
+                className="rounded-full border border-pink-200/70 bg-white/70 px-4 py-2 text-sm text-[#5c3b66] transition hover:bg-white/10"
               >
                 {item}
               </button>
@@ -367,7 +367,7 @@ export default function ChatPage() {
         </header>
 
         {activeAstrologer && (
-          <section className="mt-6 grid gap-4 rounded-[28px] border border-white/10 bg-gradient-to-r from-purple-500/15 via-pink-500/10 to-orange-400/10 p-5 md:grid-cols-4">
+          <section className="mt-6 grid gap-4 rounded-[28px] border border-pink-200/70 bg-gradient-to-r from-purple-500/15 via-pink-500/10 to-orange-400/10 p-5 md:grid-cols-4">
             <SessionMetric
               label="Session"
               value="Active"
@@ -388,7 +388,7 @@ export default function ChatPage() {
         )}
 
         <div className="grid flex-1 gap-6 py-6 lg:grid-cols-[0.72fr_1.28fr]">
-          <aside className="rounded-[32px] border border-white/10 bg-white/[0.04] p-5 md:p-6">
+          <aside className="rounded-[32px] border border-pink-200/70 bg-white/75 p-5 md:p-6">
             <h2 className="text-2xl font-black">
               {activeAstrologer
                 ? "Ask your astrologer"
@@ -402,7 +402,7 @@ export default function ChatPage() {
                   type="button"
                   onClick={() => sendMessage(prompt)}
                   disabled={loading}
-                  className="group w-full rounded-3xl border border-white/10 bg-black/20 p-4 text-left text-sm leading-relaxed text-slate-300 transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-60"
+                  className="group w-full rounded-3xl border border-pink-200/70 bg-pink-50/70 p-4 text-left text-sm leading-relaxed text-[#5c3b66] transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   <span>{prompt}</span>
                   <Icon
@@ -413,11 +413,11 @@ export default function ChatPage() {
               ))}
             </div>
 
-            <div className="mt-6 rounded-3xl border border-white/10 bg-gradient-to-br from-purple-500/15 to-pink-500/10 p-5">
+            <div className="mt-6 rounded-3xl border border-pink-200/70 bg-gradient-to-br from-purple-500/15 to-pink-500/10 p-5">
               <p className="text-sm uppercase tracking-[0.22em] text-pink-200">
                 Tip
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-slate-300">
+              <p className="mt-3 text-sm leading-relaxed text-[#5c3b66]">
                 {activeAstrologer
                   ? "Paid sessions work best when you ask one clear thing at a time. You can end the session anytime from the chat header."
                   : "Specific questions get better readings. Include the situation, your worry, and what decision you are facing."}
@@ -425,8 +425,8 @@ export default function ChatPage() {
             </div>
           </aside>
 
-          <section className="flex min-h-[640px] flex-col rounded-[32px] border border-white/10 bg-white/[0.04]">
-            <div className="flex items-center justify-between border-b border-white/10 p-5">
+          <section className="flex min-h-[640px] flex-col rounded-[32px] border border-pink-200/70 bg-white/75">
+            <div className="flex items-center justify-between border-b border-pink-200/70 p-5">
               <div className="flex items-center gap-3">
                 <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-500 via-pink-500 to-orange-400">
                   <Icon
@@ -466,7 +466,7 @@ export default function ChatPage() {
                     setMessages(starterMessages);
                     setError("");
                   }}
-                  className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-slate-300 transition hover:bg-white/10"
+                  className="rounded-full border border-pink-200/70 bg-white/70 px-4 py-2 text-sm text-[#5c3b66] transition hover:bg-white/10"
                 >
                   Clear
                 </button>
@@ -487,7 +487,7 @@ export default function ChatPage() {
                     className={`max-w-[86%] rounded-[28px] px-5 py-4 text-sm leading-relaxed md:max-w-[72%] md:text-base ${
                       message.role === "user"
                         ? "bg-white text-black"
-                        : "border border-white/10 bg-black/25 text-slate-200"
+                        : "border border-pink-200/70 bg-pink-50/75 text-slate-200"
                     }`}
                   >
                     {message.content}
@@ -497,7 +497,7 @@ export default function ChatPage() {
 
               {loading && (
                 <div className="flex justify-start">
-                  <div className="rounded-[28px] border border-white/10 bg-black/25 px-5 py-4 text-sm text-slate-300">
+                  <div className="rounded-[28px] border border-pink-200/70 bg-pink-50/75 px-5 py-4 text-sm text-[#5c3b66]">
                     Reading the chart...
                   </div>
                 </div>
@@ -528,9 +528,9 @@ export default function ChatPage() {
 
             <form
               onSubmit={handleSubmit}
-              className="border-t border-white/10 p-4"
+              className="border-t border-pink-200/70 p-4"
             >
-              <div className="flex flex-col gap-3 rounded-[28px] border border-white/10 bg-black/25 p-3 md:flex-row md:items-end">
+              <div className="flex flex-col gap-3 rounded-[28px] border border-pink-200/70 bg-pink-50/75 p-3 md:flex-row md:items-end">
                 <textarea
                   value={input}
                   onChange={(event) =>
@@ -538,7 +538,7 @@ export default function ChatPage() {
                   }
                   placeholder="Ask what your energy is trying to tell you..."
                   rows={2}
-                  className="min-h-[56px] flex-1 resize-none bg-transparent px-3 py-3 text-white outline-none placeholder:text-slate-500"
+                  className="min-h-[56px] flex-1 resize-none bg-transparent px-3 py-3 text-white outline-none placeholder:text-[#8b6a95]"
                 />
 
                 <button
@@ -569,8 +569,8 @@ function SessionMetric({
   value: string;
 }) {
   return (
-    <div className="rounded-3xl border border-white/10 bg-black/20 p-4">
-      <p className="text-xs text-slate-400">
+    <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-4">
+      <p className="text-xs text-[#8b6a95]">
         {label}
       </p>
       <h3 className="mt-2 truncate text-xl font-black">

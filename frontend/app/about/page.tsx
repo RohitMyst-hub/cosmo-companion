@@ -2,7 +2,7 @@ export default function AboutPage() {
 
   return (
 
-    <main className="min-h-screen bg-[#0F0F10] text-white overflow-hidden">
+    <main className="min-h-screen bg-transparent text-[#2f1938] overflow-hidden">
 
       {/* Hero Section */}
       <section
@@ -26,10 +26,10 @@ export default function AboutPage() {
             py-2
             rounded-full
             border
-            border-white/10
-            bg-white/5
+            border-pink-200/70
+            bg-white/70
             text-sm
-            text-slate-300
+            text-[#5c3b66]
             mb-8
             "
           >
@@ -67,7 +67,7 @@ export default function AboutPage() {
             mt-8
             text-lg
             md:text-xl
-            text-slate-400
+            text-[#8b6a95]
             max-w-3xl
             mx-auto
             leading-relaxed
@@ -100,8 +100,8 @@ export default function AboutPage() {
             className="
             rounded-3xl
             border
-            border-white/10
-            bg-white/[0.03]
+            border-pink-200/70
+            bg-white/75
             p-8
             "
           >
@@ -113,7 +113,7 @@ export default function AboutPage() {
               Real Guidance
             </h3>
 
-            <p className="text-slate-400 leading-relaxed">
+            <p className="text-[#8b6a95] leading-relaxed">
               Connect with verified astrologers for love, career,
               relationships, money, and life decisions.
             </p>
@@ -124,8 +124,8 @@ export default function AboutPage() {
             className="
             rounded-3xl
             border
-            border-white/10
-            bg-white/[0.03]
+            border-pink-200/70
+            bg-white/75
             p-8
             "
           >
@@ -137,7 +137,7 @@ export default function AboutPage() {
               AI + Astrology
             </h3>
 
-            <p className="text-slate-400 leading-relaxed">
+            <p className="text-[#8b6a95] leading-relaxed">
               Modern prediction systems combined with ancient astrology
               create faster, smarter, and personalized insights.
             </p>
@@ -148,8 +148,8 @@ export default function AboutPage() {
             className="
             rounded-3xl
             border
-            border-white/10
-            bg-white/[0.03]
+            border-pink-200/70
+            bg-white/75
             p-8
             "
           >
@@ -161,7 +161,7 @@ export default function AboutPage() {
               Gen-Z Experience
             </h3>
 
-            <p className="text-slate-400 leading-relaxed">
+            <p className="text-[#8b6a95] leading-relaxed">
               Designed like a modern social platform — clean, emotional,
               premium, and made for mobile-first users.
             </p>
@@ -180,7 +180,7 @@ export default function AboutPage() {
           mx-auto
           rounded-[40px]
           border
-          border-white/10
+          border-pink-200/70
           bg-gradient-to-br
           from-purple-500/10
           via-pink-500/5
@@ -221,7 +221,7 @@ export default function AboutPage() {
             <p
               className="
               mt-8
-              text-slate-300
+              text-[#5c3b66]
               text-lg
               leading-relaxed
               "
