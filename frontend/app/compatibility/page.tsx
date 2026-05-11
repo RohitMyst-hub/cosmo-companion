@@ -401,7 +401,7 @@ export default function CompatibilityPage() {
               Cosmic Compatibility
             </p>
 
-            <h1 className="mt-8 text-5xl font-black leading-none md:text-7xl">
+            <h1 className="mt-8 text-4xl font-black leading-none sm:text-5xl md:text-7xl">
               Find Your
               <br />
               <span className="bg-gradient-to-r from-pink-400 via-purple-400 to-orange-300 bg-clip-text text-transparent">
@@ -436,7 +436,7 @@ export default function CompatibilityPage() {
 
             <button
               onClick={() => setStep(2)}
-              className="mt-12 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 px-10 py-5 text-xl font-bold shadow-[0_10px_40px_rgba(168,85,247,0.35)] transition hover:scale-105"
+              className="mt-12 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 px-8 py-4 text-lg font-bold text-white shadow-[0_10px_40px_rgba(168,85,247,0.35)] transition hover:scale-105 sm:px-10 sm:py-5 sm:text-xl"
             >
               Start Compatibility Test
             </button>
@@ -502,11 +502,11 @@ export default function CompatibilityPage() {
               Compatibility Result
             </p>
 
-            <h1 className="mt-5 text-5xl font-black md:text-7xl">
+            <h1 className="mt-5 text-4xl font-black sm:text-5xl md:text-7xl">
               {result.resultTitle}
             </h1>
 
-            <h2 className="mt-8 text-7xl font-black md:text-9xl">
+            <h2 className="mt-8 text-5xl font-black sm:text-7xl md:text-9xl">
               {result.compatibility}%
             </h2>
 
@@ -585,7 +585,7 @@ export default function CompatibilityPage() {
 
               <button
                 onClick={downloadCard}
-                className="rounded-full border border-pink-200/70 bg-white/70 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
+                className="rounded-full border border-pink-200/70 bg-white/70 px-6 py-4 font-semibold text-[#5c3b66] transition hover:bg-white"
               >
                 Download Story Card
               </button>
@@ -601,14 +601,14 @@ export default function CompatibilityPage() {
 
               <Link
                 href="/astrologers"
-                className="rounded-full border border-pink-200/70 bg-white/70 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
+                className="rounded-full border border-pink-200/70 bg-white/70 px-6 py-4 font-semibold text-[#5c3b66] transition hover:bg-white"
               >
                 Talk to Astrologer
               </Link>
 
               <button
                 onClick={restart}
-                className="rounded-full border border-pink-200/70 bg-white/70 px-6 py-4 font-semibold text-white transition hover:bg-white/10"
+                className="rounded-full border border-pink-200/70 bg-white/70 px-6 py-4 font-semibold text-[#5c3b66] transition hover:bg-white"
               >
                 Try Again
               </button>
@@ -649,7 +649,7 @@ function PersonCard({
             onNameChange(event.target.value)
           }
           placeholder={`${label} name`}
-          className="w-full rounded-2xl border border-pink-200/70 bg-pink-50/80 px-5 py-4 text-white outline-none placeholder:text-[#8b6a95]"
+          className="w-full rounded-2xl border border-pink-200/70 bg-pink-50/80 px-5 py-4 text-[#2f1938] outline-none placeholder:text-[#8b6a95]"
         />
         <input
           type="date"
@@ -657,7 +657,7 @@ function PersonCard({
           onChange={(event) =>
             onBirthDateChange(event.target.value)
           }
-          className="w-full rounded-2xl border border-pink-200/70 bg-pink-50/80 px-5 py-4 text-white outline-none"
+          className="w-full rounded-2xl border border-pink-200/70 bg-pink-50/80 px-5 py-4 text-[#2f1938] outline-none"
         />
       <select
           value={sign}

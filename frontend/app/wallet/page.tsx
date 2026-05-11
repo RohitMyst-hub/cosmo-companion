@@ -46,7 +46,7 @@ export default function WalletPage() {
               Demo wallet
             </p>
 
-            <h1 className="mt-5 text-5xl font-black md:text-7xl">
+            <h1 className="mt-5 text-4xl font-black sm:text-5xl md:text-7xl">
               Wallet
             </h1>
 
@@ -69,7 +69,7 @@ export default function WalletPage() {
               Available Balance
             </p>
 
-            <h2 className="mt-5 text-7xl font-black">
+            <h2 className="mt-5 text-5xl font-black sm:text-7xl">
               Rs {balance}
             </h2>
 

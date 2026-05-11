@@ -105,7 +105,7 @@ export default function AstrologersPage() {
       relative
       min-h-screen
       bg-transparent
-      text-white
+      text-[#2f1938]
       overflow-x-hidden
       "
     >
@@ -153,7 +153,8 @@ export default function AstrologersPage() {
           <h1
             className="
             mt-6
-            text-6xl
+            text-5xl
+            sm:text-6xl
             md:text-8xl
             font-black
             leading-none
@@ -340,8 +341,10 @@ export default function AstrologersPage() {
                 bg-gradient-to-br
                 ${astro.color}
                 p-5
-                min-w-[320px]
-                max-w-[320px]
+                min-w-[82vw]
+                max-w-[82vw]
+                sm:min-w-[320px]
+                sm:max-w-[320px]
                 flex-shrink-0
                 `}
               >

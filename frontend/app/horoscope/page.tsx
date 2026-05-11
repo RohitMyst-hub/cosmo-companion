@@ -100,7 +100,7 @@ export default function HoroscopePage() {
             </span>
           </div>
 
-          <h1 className="mt-8 text-5xl md:text-7xl lg:text-8xl font-black leading-[0.9] tracking-tight">
+          <h1 className="mt-8 text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-black leading-[0.95] tracking-tight">
 
             Your{" "}
             <span className="bg-gradient-to-r from-violet-400 via-fuchsia-500 to-orange-400 bg-clip-text text-transparent">
@@ -148,7 +148,7 @@ export default function HoroscopePage() {
                 TODAYS ENERGY
               </p>
 
-              <h2 className="text-4xl md:text-5xl font-black mt-3 leading-none">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-black mt-3 leading-tight">
                 Mercury is literally
                 <br />
                 testing everyone rn 💀
@@ -163,8 +163,10 @@ export default function HoroscopePage() {
 
             <div
               className="
-                w-[220px]
-                h-[220px]
+                w-[160px]
+                h-[160px]
+                sm:w-[220px]
+                sm:h-[220px]
                 rounded-full
                 bg-gradient-to-br
                 from-violet-500
@@ -174,7 +176,8 @@ export default function HoroscopePage() {
                 flex
                 items-center
                 justify-center
-                text-7xl
+                text-5xl
+                sm:text-7xl
                 font-black
                 shadow-[0_0_120px_rgba(217,70,239,0.4)]
               "
@@ -251,7 +254,7 @@ export default function HoroscopePage() {
 
                 <div className="relative z-10 text-center">
 
-                  <div className="text-8xl font-black">
+                  <div className="text-6xl sm:text-8xl font-black">
                     {item.sign}
                   </div>
 
@@ -359,7 +362,7 @@ export default function HoroscopePage() {
             <div
               className={`rounded-[32px] bg-gradient-to-br ${selectedSign.color} p-8 text-center`}
             >
-              <div className="text-8xl font-black">
+              <div className="text-6xl sm:text-8xl font-black">
                 {selectedSign.sign}
               </div>
               <h2 className="mt-4 text-4xl font-black">
@@ -371,7 +374,7 @@ export default function HoroscopePage() {
             </div>
 
             <div>
-              <h2 className="text-4xl font-black">
+              <h2 className="text-3xl sm:text-4xl font-black">
                 Today&apos;s full guidance
               </h2>
 

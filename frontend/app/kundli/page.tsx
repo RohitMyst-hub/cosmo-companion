@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { useRouter } from "next/navigation";
 
 import { supabase } from "@/lib/supabase";
 
@@ -44,6 +43,14 @@ const houses = [
   "Spiritual growth",
 ];
 
+const fallbackProfile: Profile = {
+  full_name: "Cosmo Explorer",
+  birth_date: "2001-08-12",
+  birth_time: "21:30",
+  birth_place: "Mumbai, India",
+  gender: "other",
+};
+
 function getBirthSeed(profile: Profile) {
   const source = `${profile.full_name}${profile.birth_date}${profile.birth_time}${profile.birth_place}`;
 
@@ -73,9 +80,22 @@ function getAscendant(profile: Profile) {
   ];
 }
 
-export default function KundliPage() {
-  const router = useRouter();
+async function getCurrentUserWithFallback() {
+  try {
+    const authResult = await Promise.race([
+      supabase.auth.getUser(),
+      new Promise<null>((resolve) =>
+        setTimeout(() => resolve(null), 1500)
+      ),
+    ]);
 
+    return authResult?.data.user ?? null;
+  } catch {
+    return null;
+  }
+}
+
+export default function KundliPage() {
   const [profile, setProfile] =
     useState<Profile | null>(null);
   const [loading, setLoading] = useState(true);
@@ -92,12 +112,11 @@ export default function KundliPage() {
       return;
     }
 
-    const {
-      data: { user },
-    } = await supabase.auth.getUser();
+    const user = await getCurrentUserWithFallback();
 
     if (!user) {
-      router.push("/auth");
+      setProfile(fallbackProfile);
+      setLoading(false);
       return;
     }
 
@@ -108,13 +127,14 @@ export default function KundliPage() {
       .single();
 
     if (error || !data) {
-      router.push("/onboarding");
+      setProfile(fallbackProfile);
+      setLoading(false);
       return;
     }
 
     setProfile(data as Profile);
     setLoading(false);
-  }, [router]);
+  }, []);
 
   /* eslint-disable react-hooks/set-state-in-effect */
   useEffect(() => {
@@ -182,7 +202,7 @@ export default function KundliPage() {
         <header className="flex flex-col gap-5 border-b border-pink-200/70 pb-8 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="inline-flex rounded-full border border-pink-200/70 bg-white/70 px-4 py-2 text-sm text-[#5c3b66]">
-              {isDemo ? "Demo Kundli" : "Saved Kundli"}
+              {isDemo || profile === fallbackProfile ? "Sample Kundli" : "Saved Kundli"}
             </p>
 
             <h1 className="mt-5 text-4xl font-black leading-tight md:text-6xl">
@@ -190,14 +210,14 @@ export default function KundliPage() {
             </h1>
 
             <p className="mt-3 max-w-2xl text-[#8b6a95]">
-              A personalized snapshot generated from your saved birth details.
+              A personalized snapshot generated from birth details. Edit details to make it yours.
             </p>
           </div>
 
           <div className="flex flex-wrap gap-3">
             <Link
               href="/onboarding"
-              className="rounded-full border border-pink-200/70 bg-white/70 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+              className="rounded-full border border-pink-200/70 bg-white/70 px-5 py-3 text-sm font-semibold text-[#5c3b66] transition hover:bg-white"
             >
               Edit Details
             </Link>
@@ -322,7 +342,7 @@ function Detail({
       <p className="text-sm text-[#8b6a95]">
         {label}
       </p>
-      <p className="mt-2 font-semibold capitalize text-slate-100">
+      <p className="mt-2 font-semibold capitalize text-[#2f1938]">
         {value}
       </p>
     </div>

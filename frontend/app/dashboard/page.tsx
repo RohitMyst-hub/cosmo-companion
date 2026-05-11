@@ -288,7 +288,7 @@ export default function DashboardPage() {
 
             <button
               onClick={handleLogout}
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-pink-200/70 bg-white/70 px-5 text-sm font-semibold text-white transition hover:bg-white/10"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-pink-200/70 bg-white/70 px-5 text-sm font-semibold text-[#5c3b66] transition hover:bg-white"
             >
               <Icon
                 name="logout"
@@ -315,7 +315,7 @@ export default function DashboardPage() {
                   </p>
                 </div>
 
-                <div className="grid min-w-[220px] grid-cols-2 gap-3">
+                <div className="grid w-full grid-cols-2 gap-3 md:min-w-[220px]">
                   <div className="rounded-3xl border border-pink-200/70 bg-pink-50/70 p-5">
                     <p className="text-sm text-[#8b6a95]">
                       Lucky No.
@@ -647,7 +647,7 @@ function ProfileRow({
         <p className="text-xs text-[#8b6a95]">
           {label}
         </p>
-        <p className="truncate font-semibold capitalize text-slate-100">
+        <p className="truncate font-semibold capitalize text-[#2f1938]">
           {value || "Not set"}
         </p>
       </div>

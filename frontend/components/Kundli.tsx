@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 export default function Kundli() {
 
@@ -17,8 +18,8 @@ export default function Kundli() {
       rounded-[40px]
       overflow-hidden
       border
-      border-white/10
-      bg-white/5
+      border-pink-200/70
+      bg-white/75
       backdrop-blur-2xl
       ">
 
@@ -30,7 +31,8 @@ export default function Kundli() {
 
           {/* LEFT */}
           <div className="
-          p-10
+          p-6
+          sm:p-10
           md:p-16
           ">
 
@@ -39,7 +41,8 @@ export default function Kundli() {
             </p>
 
             <h2 className="
-            text-5xl
+            text-4xl
+            sm:text-5xl
             md:text-6xl
             font-black
             mt-4
@@ -57,7 +60,7 @@ export default function Kundli() {
             </h2>
 
             <p className="
-            text-slate-400
+            text-[#8b6a95]
             text-lg
             mt-6
             leading-relaxed
@@ -81,9 +84,9 @@ export default function Kundli() {
               <div className="
               p-5
               rounded-3xl
-              bg-black/20
+              bg-pink-50/70
               border
-              border-white/10
+              border-pink-200/70
               ">
 
                 <h3 className="text-3xl">
@@ -99,9 +102,9 @@ export default function Kundli() {
               <div className="
               p-5
               rounded-3xl
-              bg-black/20
+              bg-pink-50/70
               border
-              border-white/10
+              border-pink-200/70
               ">
 
                 <h3 className="text-3xl">
@@ -117,9 +120,9 @@ export default function Kundli() {
               <div className="
               p-5
               rounded-3xl
-              bg-black/20
+              bg-pink-50/70
               border
-              border-white/10
+              border-pink-200/70
               ">
 
                 <h3 className="text-3xl">
@@ -135,9 +138,9 @@ export default function Kundli() {
               <div className="
               p-5
               rounded-3xl
-              bg-black/20
+              bg-pink-50/70
               border
-              border-white/10
+              border-pink-200/70
               ">
 
                 <h3 className="text-3xl">
@@ -181,9 +184,9 @@ export default function Kundli() {
               className="
               w-full
               rounded-[36px]
-              bg-black/30
+              bg-white/80
               border
-              border-white/10
+              border-pink-200/70
               p-8
               backdrop-blur-2xl
               "
@@ -206,12 +209,12 @@ export default function Kundli() {
                   h-14
                   px-5
                   rounded-2xl
-                  bg-white/5
+                  bg-pink-50/80
                   border
-                  border-white/10
+                  border-pink-200/70
                   outline-none
-                  text-white
-                  placeholder:text-slate-500
+                  text-[#2f1938]
+                  placeholder:text-[#8b6a95]
                   "
                 />
 
@@ -222,11 +225,11 @@ export default function Kundli() {
                   h-14
                   px-5
                   rounded-2xl
-                  bg-white/5
+                  bg-pink-50/80
                   border
-                  border-white/10
+                  border-pink-200/70
                   outline-none
-                  text-white
+                  text-[#2f1938]
                   "
                 />
 
@@ -237,11 +240,11 @@ export default function Kundli() {
                   h-14
                   px-5
                   rounded-2xl
-                  bg-white/5
+                  bg-pink-50/80
                   border
-                  border-white/10
+                  border-pink-200/70
                   outline-none
-                  text-white
+                  text-[#2f1938]
                   "
                 />
 
@@ -253,16 +256,16 @@ export default function Kundli() {
                   h-14
                   px-5
                   rounded-2xl
-                  bg-white/5
+                  bg-pink-50/80
                   border
-                  border-white/10
+                  border-pink-200/70
                   outline-none
-                  text-white
-                  placeholder:text-slate-500
+                  text-[#2f1938]
+                  placeholder:text-[#8b6a95]
                   "
                 />
 
-                <button className="
+                <Link href="/kundli" className="
                 w-full
                 h-14
                 rounded-2xl
@@ -276,11 +279,15 @@ export default function Kundli() {
                 transition-all
                 duration-300
                 shadow-[0_10px_40px_rgba(168,85,247,0.3)]
+                inline-flex
+                items-center
+                justify-center
+                text-white
                 ">
 
                   Generate Kundli ✨
 
-                </button>
+                </Link>
 
               </div>
 

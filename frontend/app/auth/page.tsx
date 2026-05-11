@@ -129,7 +129,7 @@ export default function AuthPage() {
             Astrology for the next generation
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-black leading-none tracking-tight">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-black leading-none tracking-tight">
             Unlock Your
             <br />
             <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-orange-300 bg-clip-text text-transparent">
@@ -191,7 +191,7 @@ export default function AuthPage() {
                     className={`rounded-xl py-3 font-semibold capitalize transition ${
                       mode === item
                         ? "bg-white text-black"
-                        : "text-[#8b6a95] hover:text-white"
+                        : "text-[#8b6a95] hover:text-[#2f1938]"
                     }`}
                   >
                     {item}
@@ -224,7 +224,7 @@ export default function AuthPage() {
                   setEmail(event.target.value)
                 }
                 required
-                className="w-full rounded-2xl bg-white/80 border border-pink-200/70 px-5 py-4 outline-none text-white placeholder:text-[#8b6a95] focus:border-purple-500 transition-all"
+                className="w-full rounded-2xl bg-white/80 border border-pink-200/70 px-5 py-4 outline-none text-[#2f1938] placeholder:text-[#8b6a95] focus:border-purple-500 transition-all"
               />
 
               <input
@@ -236,7 +236,7 @@ export default function AuthPage() {
                 }
                 required
                 minLength={6}
-                className="w-full rounded-2xl bg-white/80 border border-pink-200/70 px-5 py-4 outline-none text-white placeholder:text-[#8b6a95] focus:border-purple-500 transition-all"
+                className="w-full rounded-2xl bg-white/80 border border-pink-200/70 px-5 py-4 outline-none text-[#2f1938] placeholder:text-[#8b6a95] focus:border-purple-500 transition-all"
               />
 
               {error && (

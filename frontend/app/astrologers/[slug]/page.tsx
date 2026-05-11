@@ -83,7 +83,7 @@ export default async function AstrologerDetailPage({
               width={720}
               height={820}
               priority
-              className="h-[520px] w-full rounded-[32px] object-cover"
+              className="h-[360px] w-full rounded-[32px] object-cover sm:h-[520px]"
             />
 
             <div className="mt-5 grid grid-cols-2 gap-3">
@@ -111,7 +111,7 @@ export default async function AstrologerDetailPage({
               {category} Specialist
             </p>
 
-            <h1 className="mt-6 text-5xl font-black leading-tight md:text-7xl">
+            <h1 className="mt-6 text-4xl font-black leading-tight sm:text-5xl md:text-7xl">
               {astrologer.name}
             </h1>
 

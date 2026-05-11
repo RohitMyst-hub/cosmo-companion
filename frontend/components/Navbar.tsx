@@ -211,6 +211,8 @@ export default function Navbar() {
             <div
               aria-hidden="true"
               className="
+              hidden
+              sm:block
               h-12
               w-20
               sm:w-28
@@ -246,6 +248,8 @@ export default function Navbar() {
               <Link
                 href="/dashboard"
                 className="
+                hidden
+                sm:inline-flex
                 px-4
                 sm:px-6
                 py-2.5
@@ -270,6 +274,8 @@ export default function Navbar() {
             <Link
               href="/auth"
               className="
+              hidden
+              sm:inline-flex
               px-4
               sm:px-6
               py-2.5
@@ -340,8 +346,13 @@ export default function Navbar() {
                 <a href="/chat" className="rounded-2xl bg-pink-100/70 px-4 py-3">AI Chat</a>
                 <a href="/kundli" className="rounded-2xl bg-pink-100/70 px-4 py-3">Kundli</a>
                 <a href="/about" className="rounded-2xl bg-pink-100/70 px-4 py-3">About</a>
-                {isLoggedIn && (
-                  <a href="/wallet" className="rounded-2xl bg-pink-100/70 px-4 py-3">Wallet</a>
+                {isLoggedIn ? (
+                  <>
+                    <a href="/dashboard" className="rounded-2xl bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 px-4 py-3 text-white">Dashboard</a>
+                    <a href="/wallet" className="rounded-2xl bg-pink-100/70 px-4 py-3">Wallet</a>
+                  </>
+                ) : (
+                  <a href="/auth" className="rounded-2xl bg-gradient-to-r from-purple-500 via-pink-500 to-orange-400 px-4 py-3 text-white">Login</a>
                 )}
               </nav>
             </div>

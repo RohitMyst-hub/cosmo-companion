@@ -425,7 +425,7 @@ export default function ChatPage() {
             </div>
           </aside>
 
-          <section className="flex min-h-[640px] flex-col rounded-[32px] border border-pink-200/70 bg-white/75">
+          <section className="flex min-h-[520px] flex-col rounded-[32px] border border-pink-200/70 bg-white/75 md:min-h-[640px]">
             <div className="flex items-center justify-between border-b border-pink-200/70 p-5">
               <div className="flex items-center gap-3">
                 <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-violet-500 via-pink-500 to-orange-400">
@@ -454,7 +454,7 @@ export default function ChatPage() {
                   <button
                     type="button"
                     onClick={endSession}
-                    className="rounded-full bg-white px-4 py-2 text-sm font-bold text-black transition hover:scale-[1.02]"
+                    className="rounded-full bg-white px-4 py-2 text-sm font-bold text-[#2f1938] transition hover:scale-[1.02]"
                   >
                     End Session
                   </button>
@@ -538,7 +538,7 @@ export default function ChatPage() {
                   }
                   placeholder="Ask what your energy is trying to tell you..."
                   rows={2}
-                  className="min-h-[56px] flex-1 resize-none bg-transparent px-3 py-3 text-white outline-none placeholder:text-[#8b6a95]"
+                  className="min-h-[56px] flex-1 resize-none bg-transparent px-3 py-3 text-[#2f1938] outline-none placeholder:text-[#8b6a95]"
                 />
 
                 <button
